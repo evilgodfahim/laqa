@@ -4,10 +4,37 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 23:31:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 05:09:35 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 23:31:29 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 05:09:35 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Workplaces should restore five days at work instead of six days]]></title>
+            <description><![CDATA[In an opinion article written by Andreas Kluth which was published in Bloomberg, in most countries, the standard workweek is defined to 40 hours. However, in Bangladesh, a South Asian country weekly...]]></description>
+            <link>https://tob.news/workplaces-should-restore-five-days-at-work-instead-of-six-days/</link>
+            <guid isPermaLink="true">https://tob.news/workplaces-should-restore-five-days-at-work-instead-of-six-days/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Muhammed Rubayet]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 05:08:07 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/11/workplace-900x506.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/workplace-900x506.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Justice for July: Now the verdict must be enforced]]></title>
+            <link>https://bangladeshpost.net/posts/justice-for-july-now-the-verdict-must-be-enforced-173471</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/justice-for-july-now-the-verdict-must-be-enforced-173471</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 30 Nov 2026 05:09:31 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The ICJ’s Rohingya ruling will test the OIC’s promises]]></title>
+            <link>https://bangladeshpost.net/posts/the-icj-s-rohingya-ruling-will-test-the-oic-s-promises-174522</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/the-icj-s-rohingya-ruling-will-test-the-oic-s-promises-174522</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Mon, 30 Nov 2026 05:09:33 GMT</pubDate>
+            <media:content url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6ad2233e47ffe.jpg" medium="image"/>
+            <media:thumbnail url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6ad2233e47ffe.jpg"/>
+        </item>
         <item>
             <title><![CDATA[A failed COP, a necessary evil and a refusal that matters]]></title>
             <description><![CDATA[Disputes over fossil-fuel phase-out, adaptation finance and a just transition left COP31 without an overarching political agreement, as climate-vulnerable countries refused to endorse what they...]]></description>
@@ -4461,34 +4488,6 @@
             <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202611/621650992c44ee08eff8d297d18223a0_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/621650992c44ee08eff8d297d18223a0_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Mob violence and impunity in Bangladesh]]></title>
-            <description><![CDATA[ON OCTOBER 29, 2020, Shahidunnabi Jewel was beaten to death in Burimari, Lalmonirhat, allegedly for insulting religion. His body was later burnt. The mob acted without any corroboration of the allegation and did not wait for legal action to be taken.]]></description>
-            <link>https://www.newagebd.net/post/opinion/322314/mob-violence-and-impunity-in-bangladesh</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/322314/mob-violence-and-impunity-in-bangladesh</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/15ff36dbb777fa81255d30f1a0125b08_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/15ff36dbb777fa81255d30f1a0125b08_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Partisan curriculum changes hurt students, education]]></title>
-            <description><![CDATA[A PARTISAN view of history, which changes as the ruling political party changes, has inconvenienced students as this view is reflected in the national curriculum. The curriculum is said to need revision every five years to ensure that texts for students remain in sync with the changing state of the world of knowledge. But...]]></description>
-            <link>https://www.newagebd.net/post/editorial/322319/partisan-curriculum-changes-hurt-students-education</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/322319/partisan-curriculum-changes-hurt-students-education</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/d283ba1951df7b58784820caf2ca4cea_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/d283ba1951df7b58784820caf2ca4cea_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Death of former Air Force officer demands transparent investigation]]></title>
-            <description><![CDATA[The recovery of the body of retired Bangladesh Air Force Flight Lieutenant KM Tahsif Souri from the Turag River has raised serious questions that the authorities must address throu...]]></description>
-            <link>https://bangladeshpost.net/posts/death-of-former-air-force-officer-demands-transparent-investigation-175039</link>
-            <guid isPermaLink="true">https://bangladeshpost.net/posts/death-of-former-air-force-officer-demands-transparent-investigation-175039</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 14 Nov 2026 14:40:10 GMT</pubDate>
         </item>
     </channel>
 </rss>
