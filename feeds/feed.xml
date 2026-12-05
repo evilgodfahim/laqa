@@ -4,17 +4,45 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 04:00:26 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 12:58:40 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 05 Dec 2026 04:00:26 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 12:58:40 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[A DU graduate’s journey to the UK Civil Service]]></title>
+            <link>https://www.tbsnews.net/features/pursuit/du-graduates-journey-uk-civil-service-1623616</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/pursuit/du-graduates-journey-uk-civil-service-1623616</guid>
+            <category><![CDATA[Pursuit]]></category>
+            <pubDate>Sat, 05 Dec 2026 12:56:59 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/05/e9113271-fee7-46df-b02c-1b9ada86cfae.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/05/e9113271-fee7-46df-b02c-1b9ada86cfae.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dhaka must review trade deals signed with Washington]]></title>
+            <description><![CDATA[THE payment for the import of wheat from the United States in the 2026 financial year surged by 72 times, as a Bangladesh Bank report shows, whilst the payment for wheat imports from Russia and Ukraine almost halved although the payment for the total wheat import increased by 20.4 per cent to...]]></description>
+            <link>https://www.newagebd.net/post/editorial/325411/dhaka-must-review-trade-deals-signed-with-washington</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325411/dhaka-must-review-trade-deals-signed-with-washington</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/89327987e784495fc7659a269add210c_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/89327987e784495fc7659a269add210c_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Govt has issues to address to protect consumers]]></title>
+            <description><![CDATA[REPEATED increases in the retail price of privately marketed liquefied petroleum gas — three times in three months and five times in seven months, each by a substantial margin — reflect the disregard of the authorities for consumers already struggling amid high inflation. Bangladesh Energy Regulatory Commission...]]></description>
+            <link>https://www.newagebd.net/post/editorial/325410/govt-has-issues-to-address-to-protect-consumers</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325410/govt-has-issues-to-address-to-protect-consumers</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/9178bc44c6af4393eb8cbf43ce291aea_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/9178bc44c6af4393eb8cbf43ce291aea_medium.jpg"/>
+        </item>
         <item>
             <title><![CDATA[What stages really involve before Rooppur supplies electricity to the grid?]]></title>
             <description><![CDATA[If everything proceeds as scheduled, Bangladesh is on the verge of reaching a major milestone by...]]></description>
             <link>https://tob.news/what-stages-really-involve-before-rooppur-supplies-electricity-to-the-grid/</link>
             <guid isPermaLink="true">https://tob.news/what-stages-really-involve-before-rooppur-supplies-electricity-to-the-grid/</guid>
             <category><![CDATA[Analysis]]></category>
-            <dc:creator><![CDATA[Md Shafiqul Islam]]></dc:creator>
             <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/04/Rooppur-Nuclear-Power-Plant-1.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/04/Rooppur-Nuclear-Power-Plant-1.jpg"/>
@@ -25,7 +53,6 @@
             <link>https://tob.news/what-is-education-ultimately-for-revisiting-the-fundamental-dimensions-of-education/</link>
             <guid isPermaLink="true">https://tob.news/what-is-education-ultimately-for-revisiting-the-fundamental-dimensions-of-education/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr Palto Datta]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 03:58:55 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/10/student-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/student-900x506.jpg"/>
@@ -36,7 +63,6 @@
             <link>https://tob.news/why-the-2026-ganges-treaty-must-prioritise-sundarbans-ecological-survival/</link>
             <guid isPermaLink="true">https://tob.news/why-the-2026-ganges-treaty-must-prioritise-sundarbans-ecological-survival/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr. Md Habibur Rahman]]></dc:creator>
             <pubDate>Sat, 05 Dec 2026 03:58:55 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/05/Farakka-Barrage.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/05/Farakka-Barrage.jpg"/>
@@ -4489,36 +4515,6 @@
             <pubDate>Wed, 18 Nov 2026 20:59:52 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/08/development.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/08/development.png"/>
-        </item>
-        <item>
-            <title><![CDATA[When Gulshan was Bhola Mahalla: Tracing an older map of Dhaka through address plaques]]></title>
-            <description><![CDATA[From Bhola Mahalla to Kathaldia, the names of Dhaka's neighbourhoods preserve fragments of a rural past increasingly obscured by the capital’s rapid urbanisation]]></description>
-            <link>https://www.tbsnews.net/features/panorama/when-gulshan-was-bhola-mahalla-tracing-older-map-dhaka-through-address-plaques</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/when-gulshan-was-bhola-mahalla-tracing-older-map-dhaka-through-address-plaques</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Wed, 18 Nov 2026 20:59:58 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/18/panorama_old_dhaka_collage_copy.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/18/panorama_old_dhaka_collage_copy.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Rural bridges need better planning, not hasty approval]]></title>
-            <description><![CDATA[The proposal for the construction of 256 rural bridges at an estimated cost of Tk 8,888.38 crore without environmental and navigation clearances raises questions about the priorities and preparedness of the authorities. The Local Government Division is reported to have submitted the proposal to the...]]></description>
-            <link>https://www.newagebd.net/post/editorial/323076/rural-bridges-need-better-planning-not-hasty-approval</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/323076/rural-bridges-need-better-planning-not-hasty-approval</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/c2437dc976c8dc3982dfe53c15fd12ff_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/c2437dc976c8dc3982dfe53c15fd12ff_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Does Bangladesh see the ghost of Hasina?]]></title>
-            <description><![CDATA[WHEN in July 2026, on the second anniversary of her ouster in the face of a student-led mass uprising and her subsequent escape to India, Sheikh Hasina announced, by way of an interview with Reuters, that she wanted to return to Bangladesh in December, many people only half-heard it, many tended not to hear it...]]></description>
-            <link>https://www.newagebd.net/post/opinion/322925/does-bangladesh-see-the-ghost-of-hasina</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/322925/does-bangladesh-see-the-ghost-of-hasina</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/a0df1dc8544550ad4a5bc57c7e200148_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/a0df1dc8544550ad4a5bc57c7e200148_medium.jpg"/>
         </item>
     </channel>
 </rss>
