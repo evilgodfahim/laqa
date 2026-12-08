@@ -4,17 +4,179 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 11:31:46 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 22:49:45 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 08 Dec 2026 11:31:46 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 22:49:45 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Inflation eases, but why is relief elusive?]]></title>
+            <description><![CDATA[Bangladesh’s inflation rate has fallen below 8 per cent for the first time in 52 months, but the statistical improvement offers little relief to millions struggling with rising living costs. The Bangladesh...]]></description>
+            <link>https://tob.news/inflation-eases-but-why-is-relief-elusive/</link>
+            <guid isPermaLink="true">https://tob.news/inflation-eases-but-why-is-relief-elusive/</guid>
+            <category><![CDATA[Analysis]]></category>
+            <dc:creator><![CDATA[Manik Muntasir]]></dc:creator>
+            <pubDate>Tue, 08 Dec 2026 22:48:17 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/Inflation-900x506.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Inflation-900x506.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A lesson in university autonomy]]></title>
+            <description><![CDATA[Recently, the education minister asked the University of Dhaka to postpone its admission test and hold it after the re-evaluation of the HSC examination scripts. But the university did not listen to him and stuck to its decision. As a result, the minister had to go to court. He was a little upset about it, although the court’s verdict ultimately went in favour of the university. Ministers should think carefully before issuing any instructions...]]></description>
+            <link>https://www.newagebd.net/post/opinion/325994/a-lesson-in-university-autonomy</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325994/a-lesson-in-university-autonomy</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/99bb2fe97ee0dd721f7d98be585b81b1_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/99bb2fe97ee0dd721f7d98be585b81b1_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[China cannot resolve all issues of Myanmar]]></title>
+            <description><![CDATA[ON 19 NOVEMBER, the International Court of Justice found by a majority of nine to six that Myanmar committed genocide against the Rohingya during the 2017 clearance operations. It was the first time the world’s highest court had held any state responsible for genocide...]]></description>
+            <link>https://www.newagebd.net/post/opinion/325993/china-cannot-resolve-all-issues-of-myanmar</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325993/china-cannot-resolve-all-issues-of-myanmar</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/e6c4879e31d137d9e9395a127401f8e0_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/e6c4879e31d137d9e9395a127401f8e0_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cost of regional disconnection]]></title>
+            <description><![CDATA[FORTY-ONE years after the South Asian Association for Regional Cooperation was founded in Dhaka, the region remains among the world’s least integrated. Geography, climate and markets bind its countries together, yet political and policy barriers keep them apart.]]></description>
+            <link>https://www.newagebd.net/post/opinion/325869/cost-of-regional-disconnection</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325869/cost-of-regional-disconnection</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/d722bd74e26ced705c634261870a21c6_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/d722bd74e26ced705c634261870a21c6_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A sharing formula that leaves out the river]]></title>
+            <description><![CDATA[IN DECEMBER 1996, Bangladesh and India signed a treaty to share the dry season flow of the Ganges at the Farakka point from January to May, the driest months each year. It was hailed as a landmark of river diplomacy between the two riparian nations at that time. That treaty is about to complete its 30-year term and...]]></description>
+            <link>https://www.newagebd.net/post/opinion/325867/a-sharing-formula-that-leaves-out-the-river</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325867/a-sharing-formula-that-leaves-out-the-river</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/559f48fa46a4406f5756dfe2ba15774d_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/559f48fa46a4406f5756dfe2ba15774d_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Rising poverty demands effective social protection]]></title>
+            <description><![CDATA[IRREGULARITIES in the selection of beneficiaries under the Family Card programme, a flagship initiative of the Bangladesh Nationalist Party-led government, may undermine its intended poverty reduction goals. According to a recent study by Research and Policy Integration for...]]></description>
+            <link>https://www.newagebd.net/post/editorial/325872/rising-poverty-demands-effective-social-protection</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325872/rising-poverty-demands-effective-social-protection</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/e4f6b8f4c35bc0b69084ebb78bbe05e1_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/e4f6b8f4c35bc0b69084ebb78bbe05e1_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Navigating noise in dietary advice]]></title>
+            <description><![CDATA[Public discussion about diet has become an increasingly noisy and confusing information environment. Governments issue guidelines, health professionals advise patients, schools teach nutrition, food companies advertise their products and social media influencers, many without qualifications, share personal opinions with...]]></description>
+            <link>https://www.newagebd.net/post/opinion/325868/navigating-noise-in-dietary-advice</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325868/navigating-noise-in-dietary-advice</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/71447e91f6ac562753ab4284092c82e4_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/71447e91f6ac562753ab4284092c82e4_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Two silences of sexual violence]]></title>
+            <description><![CDATA[A FEW days ago, a student told me that whenever she walks alone, she fears someone will touch her and that she will freeze, unable to fight back or even shout for help. The fear began when she was nine. Her grandmother told her to start wearing a hijab and to stop sitting close to her...]]></description>
+            <link>https://www.newagebd.net/post/opinion/325866/two-silences-of-sexual-violence</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325866/two-silences-of-sexual-violence</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/a2021da66a450bf4fabf2c35acecee0b_medium.jpeg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/a2021da66a450bf4fabf2c35acecee0b_medium.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Structural issues holding back private-sector  credit growth]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/structural-issues-holding-back-private-sector-credit-growth-1796739193</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/structural-issues-holding-back-private-sector-credit-growth-1796739193</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Pharmaceutical industry and post-LDC reality]]></title>
+            <description><![CDATA[Bangladesh's pharmaceutical industry stands out as one of the country's most remarkable industrial success stories. From a modest beginning, it has developed a strong domestic manufacturing base, achieved near self-sufficiency in medicine production and established an export presence in more than 160 countries. Today, local manufacturers meet around 98 per...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/pharmaceutical-industry-and-post-ldc-reality-1796739325</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/pharmaceutical-industry-and-post-ldc-reality-1796739325</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Stop killing migratory birds]]></title>
+            <description><![CDATA[During a recent visit to my village, I observed large flocks of migratory birds gathering in local water bodies, much like in other parts of the country as winter approaches. With mild winter weather and abundant food, these birds settle in ponds, beels (wetlands), haors (bowl-shaped wetlands), and other water...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/stop-killing-migratory-birds-1796739338</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/stop-killing-migratory-birds-1796739338</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Nurturing youths' reading habit]]></title>
+            <description><![CDATA[Books play an important role in making people humane, rational and creative. Beyond entertainment, they enrich language skills, stimulate imagination and develop analytical abilities. However, the habit of reading books is gradually declining, particularly among young people, largely due to excessive dependence on mobile phones and social media. Much of...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/nurturing-youths-reading-habit-1796739372</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/nurturing-youths-reading-habit-1796739372</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh's immediate priorities]]></title>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/bangladeshs-immediate-priorities-1796739541</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/bangladeshs-immediate-priorities-1796739541</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:23 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eonomic costs  of paying twice]]></title>
+            <description><![CDATA[In the Bollywood film Munna Bhai MBBS, an older man desperate to have his pension approved offers a  government clerk his belongings as a bribe, even his clothes and hearing aid, explaining each item's value. The scene is absurdly funny, but its reality is not: he seeks only a benefit...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/eonomic-costs-of-paying-twice-1796739596</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/eonomic-costs-of-paying-twice-1796739596</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:23 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Creating Employment in  Villages Remains an Unaccomplished Goal]]></title>
+            <description><![CDATA[Bangladesh has made remarkable strides in economic growth, poverty reduction, and infrastructure]]></description>
+            <link>https://dailyasianage.com/news/361036/creating-employment-in--villages-remains-an-unaccomplished-goal</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361036/creating-employment-in--villages-remains-an-unaccomplished-goal</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Pressures of Overpopulation and Poverty on Law and Order Plight]]></title>
+            <description><![CDATA[Rapid urbanization and widespread poverty present major challenges]]></description>
+            <link>https://dailyasianage.com/news/361037/the-pressures-of-overpopulation-and-poverty-on-law-and-order-plight</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361037/the-pressures-of-overpopulation-and-poverty-on-law-and-order-plight</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Unrestricted Use of Pesticides: Growing Health Risks]]></title>
+            <description><![CDATA[Osman Gani]]></description>
+            <link>https://dailyasianage.com/news/361035/unrestricted-use-of-pesticides-growing-health-risks</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361035/unrestricted-use-of-pesticides-growing-health-risks</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1796754728_8.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1796754728_8.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Integrated Action Must to Stop Child Trafficking and to End Exploiting Children]]></title>
+            <description><![CDATA[Strengthening inter-agency coordination, enhancing institutional capacity and ensuring]]></description>
+            <link>https://dailyasianage.com/news/361034/integrated-action-must-to-stop-child-trafficking-and-to-end-exploiting-children</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361034/integrated-action-must-to-stop-child-trafficking-and-to-end-exploiting-children</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1796754685_4.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1796754685_4.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Copywriting 101: Human-structured sentences can paint the picture better than AI]]></title>
             <description><![CDATA[Sure! Here is an article, ready for publication in a newspaper, discussing how to create an effective copy for advertising. There will be people who will look at the sentence above and...]]></description>
             <link>https://tob.news/copywriting-101-human-structured-sentences-can-paint-the-picture-better-than-ai/</link>
             <guid isPermaLink="true">https://tob.news/copywriting-101-human-structured-sentences-can-paint-the-picture-better-than-ai/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Navid Alam]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 11:08:20 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/copywriting-900x506.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/copywriting-900x506.png"/>
@@ -25,7 +187,6 @@
             <link>https://tob.news/overpopulation-daily-influx-cripple-dhaka-city-life/</link>
             <guid isPermaLink="true">https://tob.news/overpopulation-daily-influx-cripple-dhaka-city-life/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr. Siddhartha Shankar Joarder]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 11:03:20 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/Syed-Mahamudur-Rahman_Dhaka-Topshot2-600x338.jpeg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Syed-Mahamudur-Rahman_Dhaka-Topshot2-600x338.jpeg"/>
@@ -4353,163 +4514,6 @@
             <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202611/a4f6dd12fddefb5cdf2aec002507b641_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/a4f6dd12fddefb5cdf2aec002507b641_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s new political order faces its defining test]]></title>
-            <description><![CDATA[Democracy is challenged in situations of  political violence, demands for fairness, and decisions by governments to prioritise political pragmatism or constitutional requirements. Currently, Bangladesh faces this challenge. Following the events of July...]]></description>
-            <link>https://tob.news/bangladeshs-new-political-order-faces-its-defining-test/</link>
-            <guid isPermaLink="true">https://tob.news/bangladeshs-new-political-order-faces-its-defining-test/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 22 Nov 2026 09:02:32 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/06/bangladesh-politics2.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/06/bangladesh-politics2.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Parliament representation reflects diversity]]></title>
-            <description><![CDATA[Whether financial power is now winning the chance to represent people in Parliament, one of the...]]></description>
-            <link>https://tob.news/parliament-representation-reflects-diversity/</link>
-            <guid isPermaLink="true">https://tob.news/parliament-representation-reflects-diversity/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 22 Nov 2026 09:02:32 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/10/Jatiya-Sangsad-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/Jatiya-Sangsad-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Durga Puja reflects Bangladesh’s communal harmony]]></title>
-            <description><![CDATA[As goddess Durga heads back home to Kailash, marking the end of the grand Sharadiya Durga...]]></description>
-            <link>https://tob.news/durga-puja-reflects-bangladeshs-communal-harmony/</link>
-            <guid isPermaLink="true">https://tob.news/durga-puja-reflects-bangladeshs-communal-harmony/</guid>
-            <category><![CDATA[Analysis]]></category>
-            <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/10/Durga-Puja-11-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/Durga-Puja-11-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[A landmark verdict on Rohingya genocide]]></title>
-            <description><![CDATA[The International Court of Justice (ICJ), the UN's principal judicial organ, has delivered a landmark verdict that Myanmar committed genocide against its ethnic Rohingya population during the 2017 military crackdown in northern Rakhine State. The significance of the ruling cannot be overstated, as Myanmar has long tried to mislead the...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/a-landmark-verdict-on-rohingya-genocide-1795271471</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/a-landmark-verdict-on-rohingya-genocide-1795271471</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh's FTA push]]></title>
-            <description><![CDATA[Bangladesh has long been talking about signing free trade agreements (FTAs) with several trading partners. Nevertheless, progress in this regard was minimal even two years ago. However, progress has accelerated under the Yunus-led interim government, especially after Bangladesh signed the Agreement on Reciprocal Trade (ART) with the United States (US)....]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/bangladeshs-fta-push-1795271647</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/bangladeshs-fta-push-1795271647</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A new horizon for financial inclusion]]></title>
-            <link>https://today.thefinancialexpress.com.bd/editorial/a-new-horizon-for-financial-inclusion-1795271693</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/a-new-horizon-for-financial-inclusion-1795271693</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Side hustles and the new meaning of work]]></title>
-            <description><![CDATA[Not long ago, a stable job with a fixed salary was the goal for most young people. Today, many of them are quietly building a second source of income alongside their first. According to Intuit's consumer survey, nearly two-thirds of 18-to-35-year-olds have started or plan to start a side hustle....]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/side-hustles-and-the-new-meaning-of-work-1795271715</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/side-hustles-and-the-new-meaning-of-work-1795271715</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Smartphones stealing young people's sleep]]></title>
-            <description><![CDATA[With technological advancement, the lifestyles of young people have changed significantly. Smartphones have become an integral part of their lives, serving as essential tools for education, communication and entertainment. However, excessive smartphone use, particularly at night, is increasingly taking a toll on their sleeping habits, with potentially serious consequences for...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/smartphones-stealing-young-peoples-sleep-1795271726</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/smartphones-stealing-young-peoples-sleep-1795271726</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:37 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh taxes sugary drinks, but is it taxing sugar?]]></title>
-            <description><![CDATA[Consider two bottles of sugary drinks on a supermarket shelf. One contains twice as much sugar as the other. Yet the difference in their sugar content may have little bearing on the tax they attract. Instead, their tax liabilities largely depend on how the products are classified and valued. This...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/views-opinion/bangladesh-taxes-sugary-drinks-but-is-it-taxing-sugar-1795271845</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/bangladesh-taxes-sugary-drinks-but-is-it-taxing-sugar-1795271845</guid>
-            <category><![CDATA[Views & Opinion]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:39 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reciprocal Understanding Between Political Parties Is Indispensable]]></title>
-            <description><![CDATA[Bangladesh is a country with a rich history of political movements, democratic]]></description>
-            <link>https://dailyasianage.com/news/360413/reciprocal-understanding-between-political-parties-is-indispensable</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360413/reciprocal-understanding-between-political-parties-is-indispensable</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reviving Prospects in  Jute Sector Should Be Utilized]]></title>
-            <description><![CDATA[Jute, popularly known as the 'Golden Fibre of Bangladesh', has long been]]></description>
-            <link>https://dailyasianage.com/news/360412/reviving-prospects-in--jute-sector-should-be-utilized</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360412/reviving-prospects-in--jute-sector-should-be-utilized</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Medical Education in Bangladesh: Quality Must Come Before Expansion]]></title>
-            <description><![CDATA[Dr. Khondker A. K. Azad]]></description>
-            <link>https://dailyasianage.com/news/360411/medical-education-in-bangladesh-quality-must-come-before-expansion</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360411/medical-education-in-bangladesh-quality-must-come-before-expansion</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:44 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1795277863_2.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1795277863_2.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Interpretation of Diverse Roles Played by Human Mind]]></title>
-            <description><![CDATA[Human mind is one of the most vital organs among other parts]]></description>
-            <link>https://dailyasianage.com/news/360410/interpretation-of-diverse-roles-played-by-human-mind</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360410/interpretation-of-diverse-roles-played-by-human-mind</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A School Steeped in History, A Museum Built on Memories]]></title>
-            <description><![CDATA[From Nobel laureate Amartya Sen to national leaders like Tajuddin Ahmad, St.]]></description>
-            <link>https://dailyasianage.com/news/360409/a-school-steeped-in-history-a-museum-built-on-memories</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360409/a-school-steeped-in-history-a-museum-built-on-memories</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:48 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1795277726_5.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1795277726_5.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Fisheries Resources Under Threat from Climate Crisis]]></title>
-            <description><![CDATA[Shafiqul Islam Khokon]]></description>
-            <link>https://dailyasianage.com/news/360408/fisheries-resources-under-threat-from-climate-crisis</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360408/fisheries-resources-under-threat-from-climate-crisis</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:48 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1795277619_3.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1795277619_3.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Incorporating Supply Chain Management into Basic Education: Determining the Ideal Level for Developing Countries]]></title>
-            <link>https://bangladeshpost.net/posts/incorporating-supply-chain-management-into-basic-education-determining-the-ideal-level-for-developing-countries-173697</link>
-            <guid isPermaLink="true">https://bangladeshpost.net/posts/incorporating-supply-chain-management-into-basic-education-determining-the-ideal-level-for-developing-countries-173697</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sat, 21 Nov 2026 21:20:59 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s digital gap: Connected, but not empowered]]></title>
-            <description><![CDATA[Bangladesh has made considerable progress in expanding internet access, mobile phone use and digital public services. Yet a critical question remains: has this technological expansion genuinely...]]></description>
-            <link>https://www.tbsnews.net/thoughts/bangladeshs-digital-gap-connected-not-empowered-1609731</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/bangladeshs-digital-gap-connected-not-empowered-1609731</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Sat, 21 Nov 2026 15:46:59 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/21/b1793268-066d-426a-b6e2-6b05c7215baf-0.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/21/b1793268-066d-426a-b6e2-6b05c7215baf-0.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Fixing Bangla QR: How to curb misuse without derailing financial inclusion]]></title>
-            <link>https://www.tbsnews.net/thoughts/fixing-bangla-qr-how-curb-misuse-without-derailing-financial-inclusion-1609711</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/fixing-bangla-qr-how-curb-misuse-without-derailing-financial-inclusion-1609711</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Sat, 21 Nov 2026 15:46:59 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/21/bangla-qr.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/21/bangla-qr.png"/>
         </item>
     </channel>
 </rss>
