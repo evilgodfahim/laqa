@@ -4,17 +4,57 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 09 Dec 2026 22:57:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 11:00:46 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2026 22:57:59 GMT</pubDate>
+        <pubDate>Thu, 10 Dec 2026 11:00:46 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Looking for Zakaria, Reaz & Noorul for Halal export]]></title>
+            <description><![CDATA[With LDC graduation approaching in 2029, aspirations for a trillion-dollar economy by 2034, and the creation of ten million jobs, Bangladesh must translate international cooperation into productive investment, export diversification and quality...]]></description>
+            <link>https://tob.news/looking-for-zakaria-reaz-noorul-for-halal-export/</link>
+            <guid isPermaLink="true">https://tob.news/looking-for-zakaria-reaz-noorul-for-halal-export/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[M S Siddiqui]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 10:54:14 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/halal-900x506.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/halal-900x506.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s human rights situation: Are the most vulnerable protected?]]></title>
+            <description><![CDATA[Whilst public discourse on human rights tends to centre on civil and political rights – such...]]></description>
+            <link>https://tob.news/bangladeshs-human-rights-situation-are-the-most-vulnerable-protected/</link>
+            <guid isPermaLink="true">https://tob.news/bangladeshs-human-rights-situation-are-the-most-vulnerable-protected/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Mushfika Jahan]]></dc:creator>
+            <pubDate>Thu, 10 Dec 2026 10:49:14 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/human-rights-day-600x338.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/human-rights-day-600x338.png"/>
+        </item>
+        <item>
+            <title><![CDATA[When electricity first lit up Dhaka]]></title>
+            <description><![CDATA[From the first electric street lamps in 1901 to today's power grid, Dhaka's electricity infrastructure has undergone more than a century of change]]></description>
+            <link>https://www.tbsnews.net/features/panorama/when-electricity-first-lit-dhaka-1628676</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/when-electricity-first-lit-dhaka-1628676</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Thu, 10 Dec 2026 10:59:19 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/1904_ball_room.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/1904_ball_room.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The world calls it Aqua Splash. We love it as Firoza]]></title>
+            <link>https://www.tbsnews.net/features/mode/world-calls-it-aqua-splash-we-love-it-firoza-1629156</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/mode/world-calls-it-aqua-splash-we-love-it-firoza-1629156</guid>
+            <category><![CDATA[Mode]]></category>
+            <pubDate>Thu, 10 Dec 2026 10:59:19 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/untitled_design_5.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/untitled_design_5.png"/>
+        </item>
         <item>
             <title><![CDATA[The reputation paradox in public relations]]></title>
             <description><![CDATA[When a company receives favourable media coverage, the achievement belongs to the organisation. When negative publicity emerges, the public relations department is often the first to face uncomfortable questions. Why was the...]]></description>
             <link>https://tob.news/the-reputation-paradox-in-public-relations/</link>
             <guid isPermaLink="true">https://tob.news/the-reputation-paradox-in-public-relations/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Md Sultan Uddin]]></dc:creator>
             <pubDate>Wed, 09 Dec 2026 22:56:27 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/11/Sultan-Uddin-portrait-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Sultan-Uddin-portrait-900x506.jpg"/>
@@ -4467,42 +4507,6 @@
             <pubDate>Mon, 23 Nov 2026 13:52:02 GMT</pubDate>
             <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/sto02899.jpg" medium="image"/>
             <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/sto02899.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Beyond the negotiation halls: Six lessons from COP31 and a vision for Bangladesh]]></title>
-            <link>https://www.tbsnews.net/thoughts/beyond-negotiation-halls-six-lessons-cop31-and-vision-bangladesh-1611281</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/beyond-negotiation-halls-six-lessons-cop31-and-vision-bangladesh-1611281</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Mon, 23 Nov 2026 13:52:02 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/cop31.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/cop31.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[AI is transforming legal practice. What does the future hold for lawyers?]]></title>
-            <link>https://www.tbsnews.net/thoughts/ai-transforming-legal-practice-what-does-future-hold-lawyers-1611291</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/ai-transforming-legal-practice-what-does-future-hold-lawyers-1611291</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Mon, 23 Nov 2026 13:52:02 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/11_sci-tech_0_0_1.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/11_sci-tech_0_0_1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Banani turned a dumping ground into an urban forest. Can Dhaka follow?]]></title>
-            <link>https://www.tbsnews.net/features/panorama/banani-turned-dumping-ground-urban-forest-can-dhaka-follow-1611131</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/banani-turned-dumping-ground-urban-forest-can-dhaka-follow-1611131</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Mon, 23 Nov 2026 13:52:02 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/04_5.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/04_5.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The rice ration: How western fast fashion subsidises itself with hunger]]></title>
-            <link>https://www.tbsnews.net/features/panorama/rice-ration-how-western-fast-fashion-subsidises-itself-hunger-1611116</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/rice-ration-how-western-fast-fashion-subsidises-itself-hunger-1611116</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Mon, 23 Nov 2026 13:52:02 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/08_panorama_garments.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/23/08_panorama_garments.png"/>
         </item>
     </channel>
 </rss>
