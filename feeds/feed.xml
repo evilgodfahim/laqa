@@ -4,10 +4,36 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 21:34:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 02:01:29 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 21:34:48 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 02:01:29 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Their bodies bore the scars of 1971: Remembering the women of Liberation War]]></title>
+            <description><![CDATA[On the battlefield and beyond, women risked everything for Bangladesh’s freedom, yet their stories remain largely unwritten.]]></description>
+            <link>https://www.tbsnews.net/features/In-the-views/their-bodies-bore-scars-1971-remembering-women-liberation-war-1635316</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/In-the-views/their-bodies-bore-scars-1971-remembering-women-liberation-war-1635316</guid>
+            <category><![CDATA[Features]]></category>
+            <pubDate>Thu, 17 Dec 2026 01:59:13 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/16/f40274f3-3427-4b62-8175-9b69278ca107.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/16/f40274f3-3427-4b62-8175-9b69278ca107.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Justice for July: Now the verdict must be enforced]]></title>
+            <link>https://bangladeshpost.net/posts/justice-for-july-now-the-verdict-must-be-enforced-173471</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/justice-for-july-now-the-verdict-must-be-enforced-173471</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Thu, 17 Dec 2026 02:01:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The ICJ’s Rohingya ruling will test the OIC’s promises]]></title>
+            <link>https://bangladeshpost.net/posts/the-icj-s-rohingya-ruling-will-test-the-oic-s-promises-174522</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/the-icj-s-rohingya-ruling-will-test-the-oic-s-promises-174522</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Thu, 17 Dec 2026 02:01:27 GMT</pubDate>
+            <media:content url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6ad2233e47ffe.jpg" medium="image"/>
+            <media:thumbnail url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6ad2233e47ffe.jpg"/>
+        </item>
         <item>
             <title><![CDATA[China Shock 2.0: Global industrial transformation and its implications for Bangladesh]]></title>
             <description><![CDATA[Bangladesh should actively target Chinese manufacturers seeking overseas production locations, focusing on genuine manufacturing relocation that creates domestic value addition and complies with...]]></description>
@@ -4469,34 +4495,6 @@
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202611/a3e5da2367e248ee70d7df49dd6ef81e_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/a3e5da2367e248ee70d7df49dd6ef81e_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Govt must address incapacity, protect rivers around Dhaka]]></title>
-            <description><![CDATA[A SERIES of court directives to relevant authorities, government initiatives, many often flawed, the moneyed and political clout of offenders and the spending of a huge amount of money over the years have failed to stop the pollution of the rivers that flow around Dhaka. The government does not effectively comply with court orders to end river pollution and whenever it takes some measures, the situation falls back to square one in...]]></description>
-            <link>https://www.newagebd.net/post/editorial/324635/govt-must-address-incapacity-protect-rivers-around-dhaka</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/324635/govt-must-address-incapacity-protect-rivers-around-dhaka</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/0dd404f3440abb92f9416d82b7d3ffc0_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/0dd404f3440abb92f9416d82b7d3ffc0_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Who decides when a woman seeks care?]]></title>
-            <description><![CDATA[A LARGE part of my work involves listening to people and communities and capturing their stories. It is a practice that helps us understand the real problems we are trying to solve and how we can meaningfully be part of the solution. During my last three visits to different parts of Bangladesh, I met several pregnant women in their fifth to seventh month of pregnancy who were visiting a local clinic for the first time. They came only...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324634/who-decides-when-a-woman-seeks-care</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324634/who-decides-when-a-woman-seeks-care</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/9c5edb263c0798545b164972194dcbb6_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/9c5edb263c0798545b164972194dcbb6_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Death of former Air Force officer demands transparent investigation]]></title>
-            <description><![CDATA[The recovery of the body of retired Bangladesh Air Force Flight Lieutenant KM Tahsif Souri from the Turag River has raised serious questions that the authorities must address throu...]]></description>
-            <link>https://bangladeshpost.net/posts/death-of-former-air-force-officer-demands-transparent-investigation-175039</link>
-            <guid isPermaLink="true">https://bangladeshpost.net/posts/death-of-former-air-force-officer-demands-transparent-investigation-175039</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Mon, 30 Nov 2026 17:48:50 GMT</pubDate>
         </item>
     </channel>
 </rss>
