@@ -4,17 +4,35 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 08:07:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 15:31:28 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 08:07:44 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 15:31:28 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Chongqing: A short trip to China’s future city]]></title>
+            <description><![CDATA[With layered streets, underground history, lantern-lit landmarks and a dazzling drone show, Chongqing feels like a city from the future, but one that still holds on to its past]]></description>
+            <link>https://www.tbsnews.net/features/explorer/chongqing-short-trip-chinas-future-city-1635781</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/explorer/chongqing-short-trip-chinas-future-city-1635781</guid>
+            <category><![CDATA[Explorer]]></category>
+            <pubDate>Thu, 17 Dec 2026 15:30:09 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/17/a_view_of_chongqing_central_business_district.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/17/a_view_of_chongqing_central_business_district.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Soft-shell crab farming offers new hope for coastal livelihoods in Maheshkhali]]></title>
+            <link>https://www.tbsnews.net/features/panorama/soft-shell-crab-farming-offers-new-hope-coastal-livelihoods-maheshkhali-1635641</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/soft-shell-crab-farming-offers-new-hope-coastal-livelihoods-maheshkhali-1635641</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Thu, 17 Dec 2026 15:30:09 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/17/5.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/17/5.jpg"/>
+        </item>
         <item>
             <title><![CDATA[How to face the US ‘reciprocal’ tariff?]]></title>
             <description><![CDATA[On November 25, the US trade representative proposed a levy of up to 18 percent on goods from Bangladesh, one of 14 economies accused of fostering ‘structural excess capacity’ and unfair manufacturing...]]></description>
             <link>https://tob.news/how-to-face-the-us-reciprocal-tariff/</link>
             <guid isPermaLink="true">https://tob.news/how-to-face-the-us-reciprocal-tariff/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[M S Siddiqui]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 08:05:07 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/11/Trump-7-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Trump-7-900x506.jpg"/>
@@ -25,7 +43,6 @@
             <link>https://tob.news/does-corruption-have-a-single-definition/</link>
             <guid isPermaLink="true">https://tob.news/does-corruption-have-a-single-definition/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr Siddharta Shankar Joarder]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 08:05:07 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/11/Corruption-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Corruption-600x338.jpg"/>
@@ -4476,25 +4493,6 @@
             <pubDate>Mon, 30 Nov 2026 17:47:19 GMT</pubDate>
             <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/30/unemployment.jpg" medium="image"/>
             <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/30/unemployment.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The growing cost of public insecurity in Bangladesh]]></title>
-            <link>https://www.tbsnews.net/thoughts/growing-cost-public-insecurity-bangladesh-1618426</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/growing-cost-public-insecurity-bangladesh-1618426</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Mon, 30 Nov 2026 17:47:19 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/30/mehedi_hasan_10_1.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/30/mehedi_hasan_10_1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Worrying violation of people’s right to privacy]]></title>
-            <description><![CDATA[AMID continued violence instigated by the deposed Awami League in an attempt to create political instability, law enforcement agencies have tightened security. However, checking individuals’ phones in the name of maintaining law and order is unacceptable. In a photograph published in New Age on November 30, two police personnel are seen checking the mobile phones of passengers on a Dhaka-bound bus at the Dhaleshwari...]]></description>
-            <link>https://www.newagebd.net/post/editorial/324793/worrying-violation-of-peoples-right-to-privacy</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/324793/worrying-violation-of-peoples-right-to-privacy</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/3bb86911fd1f061c873eb919b3a76fc5_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/3bb86911fd1f061c873eb919b3a76fc5_medium.jpg"/>
         </item>
     </channel>
 </rss>
