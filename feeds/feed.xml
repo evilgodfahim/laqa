@@ -4,17 +4,161 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 13:32:56 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 18:33:34 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 13:32:56 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 18:33:34 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Why is rapid digitisation leaving Bangladesh exposed to cyber threats?]]></title>
+            <description><![CDATA[Bangladesh has made great strides in recent years to digitise various aspects of life. Many people now use mobile phones and the internet to make purchases and access various government services. Moreover,...]]></description>
+            <link>https://tob.news/why-is-rapid-digitisation-leaving-bangladesh-exposed-to-cyber-threats/</link>
+            <guid isPermaLink="true">https://tob.news/why-is-rapid-digitisation-leaving-bangladesh-exposed-to-cyber-threats/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Md Noor Hamza Peash]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 18:31:12 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/10/Cybersecurity-900x506.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/Cybersecurity-900x506.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Vanilla takes root in Bangladesh]]></title>
+            <description><![CDATA[Farmers and researchers across Bangladesh are experimenting with vanilla, a high-value tropical crop with the potential to become a new addition to the country’s agriculture. But turning the...]]></description>
+            <link>https://www.tbsnews.net/features/panorama/vanilla-takes-root-bangladesh-1636881</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/vanilla-takes-root-bangladesh-1636881</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:17 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/1000078235.jpg.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/1000078235.jpg.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Beyond water sharing: The Ganges needs water justice]]></title>
+            <link>https://www.tbsnews.net/features/panorama/beyond-water-sharing-ganges-needs-water-justice-1636891</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/beyond-water-sharing-ganges-needs-water-justice-1636891</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:17 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/19/np_file_223828.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/19/np_file_223828.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Serviced apartments: An emerging alternative to hotels in Dhaka]]></title>
+            <link>https://www.tbsnews.net/features/panorama/serviced-apartments-emerging-alternative-hotels-dhaka-1636491</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/serviced-apartments-emerging-alternative-hotels-dhaka-1636491</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:17 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/whatsapp_image_2026-12-17_at_15.26.08_1.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/whatsapp_image_2026-12-17_at_15.26.08_1.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Beyond Advertising: How influencer marketing is reshaping business growth]]></title>
+            <link>https://www.tbsnews.net/features/panorama/beyond-advertising-how-influencer-marketing-reshaping-business-growth-1636496</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/beyond-advertising-how-influencer-marketing-reshaping-business-growth-1636496</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:17 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/influencer_marketing_copy.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/influencer_marketing_copy.png"/>
+        </item>
+        <item>
+            <title><![CDATA[G20 and COP: Summits without substance]]></title>
+            <link>https://www.tbsnews.net/features/big-picture/g20-cop-summits-without-substance-1636631</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/big-picture/g20-cop-summits-without-substance-1636631</guid>
+            <category><![CDATA[The Big Picture]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:17 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/16_big_picture_global_summit_copy.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/16_big_picture_global_summit_copy.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Beyond COP31: Turning climate diplomacy into tangible gains for Bangladesh]]></title>
+            <description><![CDATA[Bangladesh advanced its climate priorities in Antalya through financing opportunities, carbon-market cooperation and renewable energy initiatives. The challenge now is to translate these diplomatic...]]></description>
+            <link>https://www.tbsnews.net/thoughts/beyond-cop31-turning-climate-diplomacy-tangible-gains-bangladesh-1636871</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/beyond-cop31-turning-climate-diplomacy-tangible-gains-bangladesh-1636871</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:22 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/flood_sylhet-3.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/flood_sylhet-3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Social protection is about more than poverty reduction]]></title>
+            <link>https://www.tbsnews.net/thoughts/social-protection-about-more-poverty-reduction-1636876</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/social-protection-about-more-poverty-reduction-1636876</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:31:22 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/08_panorama_poverty_line.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/18/08_panorama_poverty_line.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Connecting Bhola's gas to national grid]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/connecting-bholas-gas-to-national-grid-1797601748</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/connecting-bholas-gas-to-national-grid-1797601748</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Who pays when import duties fall?]]></title>
+            <description><![CDATA[A new study by the Research and Policy Integration for Development (RAPID) has put a price tag on sweeping tariff cuts in Bangladesh, warning that they could cost the government as much as $2.4 billion in revenue. That is a quarter of what the country collects from imports. At a...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/who-pays-when-import-duties-fall-1797601813</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/who-pays-when-import-duties-fall-1797601813</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A water war against Bangladesh]]></title>
+            <description><![CDATA[The bilateral treaty on sharing Ganges water expired last week with no visible sign of renewed negotiations, further straining Bangladesh-India relations. The 30-year treaty was a binding legal framework to ensure water flows in the Padma in Bangladesh, the lower riparian country, during the dry season. The source of this...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/a-water-war-against-bangladesh-1797601882</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/a-water-war-against-bangladesh-1797601882</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[More lending for economic recovery]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/more-lending-for-economic-recovery-1797601911</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/more-lending-for-economic-recovery-1797601911</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Eliminate what we can, address what we cannot]]></title>
+            <description><![CDATA[Can the world ever reach a point where no greenhouse gases are emitted at all?This brings us to two important concepts: Net Zero and Absolute Zero. Absolute Zero means eliminating all greenhouse gas emissions, while Net Zero means balancing remaining human-induced emissions with greenhouse gases removed from the atmosphere. Net...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/eliminate-what-we-can-address-what-we-cannot-1797601946</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/eliminate-what-we-can-address-what-we-cannot-1797601946</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Railways: the backbone of Bangladesh's logistics ecosystem]]></title>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/railways-the-backbone-of-bangladeshs-logistics-ecosystem-1797601681</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/railways-the-backbone-of-bangladeshs-logistics-ecosystem-1797601681</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Mirpur Clash: No compromise on restoring order in the capital]]></title>
+            <link>https://bangladeshpost.net/posts/mirpur-clash-no-compromise-on-restoring-order-in-the-capital-173981</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/mirpur-clash-no-compromise-on-restoring-order-in-the-capital-173981</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Are algorithms becoming the invisible architects of human behaviour?]]></title>
+            <description><![CDATA[Nilufer Yasmin MunniThe Allegory of the Cave by Plato is an ancient story written as a metaphor that depicts a group of prisoners who have been imprisoned in a cave for all their lives, with their backs to a wall. They have never known any other world, so they think that what the...]]></description>
+            <link>https://bangladeshpost.net/posts/are-algorithms-becoming-the-invisible-architects-of-human-behaviour-176119</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/are-algorithms-becoming-the-invisible-architects-of-human-behaviour-176119</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:32 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Miliband speaks of a Middle East policy shift - so it's time to pick a side]]></title>
+            <link>https://bangladeshpost.net/posts/miliband-speaks-of-a-middle-east-policy-shift-so-it-s-time-to-pick-a-side-173983</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/miliband-speaks-of-a-middle-east-policy-shift-so-it-s-time-to-pick-a-side-173983</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Fri, 18 Dec 2026 18:33:32 GMT</pubDate>
+            <media:content url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6abf7a27365bf.jpg" medium="image"/>
+            <media:thumbnail url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6abf7a27365bf.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Why Europe’s shift to the right matters to Bangladesh]]></title>
             <description><![CDATA[The rise of right-wing populist forces across Europe and the United States is reshaping global politics,...]]></description>
             <link>https://tob.news/why-europes-shift-to-the-right-matters-to-bangladesh/</link>
             <guid isPermaLink="true">https://tob.news/why-europes-shift-to-the-right-matters-to-bangladesh/</guid>
             <category><![CDATA[Analysis]]></category>
-            <dc:creator><![CDATA[TIMES Report]]></dc:creator>
             <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/Europe-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Europe-600x338.jpg"/>
@@ -4344,168 +4488,6 @@
             <pubDate>Thu, 03 Dec 2026 08:33:57 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1796195508_1.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1796195508_1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Palestine Action Deserves Political Rights to Carry Out Rallies in Britain]]></title>
-            <description><![CDATA[Ahmad Ishmael Wahhab]]></description>
-            <link>https://dailyasianage.com/news/360848/palestine-action-deserves-political-rights-to-carry-out-rallies-in-britain</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360848/palestine-action-deserves-political-rights-to-carry-out-rallies-in-britain</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Thu, 03 Dec 2026 08:34:01 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796234627_5.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796234627_5.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Refugees Exodus Is Another Global Gridlock in Today's World]]></title>
-            <description><![CDATA[Arpita Nowrin Mou]]></description>
-            <link>https://dailyasianage.com/news/360847/refugees-exodus-is-another-global-gridlock-in-todays-world</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360847/refugees-exodus-is-another-global-gridlock-in-todays-world</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Thu, 03 Dec 2026 08:34:01 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796234574_8.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796234574_8.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New US Tariffs: Opportunities and Emerging Challenges for Bangladesh]]></title>
-            <description><![CDATA[Bangladesh and the United States have maintained a significant economic relationship for decades, with the US emerging as]]></description>
-            <link>https://dailyasianage.com/news/360843/new-us-tariffs-opportunities-and-emerging-challenges-for-bangladesh</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360843/new-us-tariffs-opportunities-and-emerging-challenges-for-bangladesh</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Thu, 03 Dec 2026 08:34:01 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796195435_8.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796195435_8.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s dying rivers: How siltation deepens rural poverty and drives urban migration]]></title>
-            <description><![CDATA[Throughout history, the economy, culture, agriculture and lifestyles of Bangladesh have been influenced by the rivers. They have played a key role in the transportation, fisheries and agriculture industries, as well as...]]></description>
-            <link>https://tob.news/bangladeshs-dying-rivers-how-siltation-deepens-rural-poverty-and-drives-urban-migration/</link>
-            <guid isPermaLink="true">https://tob.news/bangladeshs-dying-rivers-how-siltation-deepens-rural-poverty-and-drives-urban-migration/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 06:19:21 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/11/karnaphuli-river4-900x506.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/karnaphuli-river4-900x506.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[UNiTE all: Put an end to violence against women]]></title>
-            <description><![CDATA[A two-week-long, coordinated campaign to end all forms of violence against women is being observed worldwide,...]]></description>
-            <link>https://tob.news/unite-all-put-an-end-to-violence-against-women/</link>
-            <guid isPermaLink="true">https://tob.news/unite-all-put-an-end-to-violence-against-women/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 06:19:21 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/12/women-safety-in-bangaldesh-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/women-safety-in-bangaldesh-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ensuring food safety is an urgent necessity]]></title>
-            <description><![CDATA[Food is a key way in which people receive vital nutrients. Our bodies process food and...]]></description>
-            <link>https://tob.news/ensuring-food-safety-is-an-urgent-necessity/</link>
-            <guid isPermaLink="true">https://tob.news/ensuring-food-safety-is-an-urgent-necessity/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 06:19:21 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/02/Chawkbazar-iftar-market.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/02/Chawkbazar-iftar-market.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Cut in patient’s meal in Barishal hospital unacceptable]]></title>
-            <description><![CDATA[THIS is concerning that Sher-e-Bangla Medical College Hospital, a public healthcare facility, in Barishal fails to meet patients’ dietary needs. The hospital authorities have reduced the daily food allocation per patient by Tk 15 from Tk 175. The reduction in the allocation has removed eggs from breakfast, beginning on October 15. It also reduced the provision for fish and meat that the patients are served. The hospital has 1,000 beds but it...]]></description>
-            <link>https://www.newagebd.net/post/editorial/324978/cut-in-patients-meal-in-barishal-hospital-unacceptable</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/324978/cut-in-patients-meal-in-barishal-hospital-unacceptable</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/f38f5f8b016d5bc5541c86320ffaab88_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/f38f5f8b016d5bc5541c86320ffaab88_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Myanmar’s ethnic armies seek a better union, not a broken one]]></title>
-            <link>https://www.newagebd.net/post/opinion/324958/myanmars-ethnic-armies-seek-a-better-union-not-a-broken-one</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324958/myanmars-ethnic-armies-seek-a-better-union-not-a-broken-one</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/ba036bb2ee244cbc063730e9a02a0fa5_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/ba036bb2ee244cbc063730e9a02a0fa5_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The cost of losing traditions in Rangamati]]></title>
-            <description><![CDATA[RANGAMATI, in the south-eastern hill tracts of Bangladesh, is known mostly as a scenic tourist destination, even though serious questions remain regarding the sustainability of constructing luxurious hotels and resorts or carving paved roads through fragile hills simply to attract occasional bikers and holidaymakers, all while completely ignoring the local ecology, indigenous culture, and community consent. Earlier this year, I visited...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324960/the-cost-of-losing-traditions-in-rangamati</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324960/the-cost-of-losing-traditions-in-rangamati</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/20efe908d8452d02223f55a1b960f5c5_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/20efe908d8452d02223f55a1b960f5c5_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The short clock of refugee aid]]></title>
-            <description><![CDATA[A CHILD born in Cox’s Bazar after her family fled Myanmar in August 2017 could be nine years old today. She has had time to learn to read, make friends and begin asking where her parents grew up. Yet, the learning centre she attends may have to look for funding to keep its teachers from one year to the next. On paper, the Rohingya response is a two-year plan. The budget still runs one year at a time. The child’s education...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324784/the-short-clock-of-refugee-aid</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324784/the-short-clock-of-refugee-aid</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/d86697c40dfe855ec4e838d45794070e_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/d86697c40dfe855ec4e838d45794070e_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Authorities cannot afford to ignore rising violence]]></title>
-            <description><![CDATA[THE Awami League’s continuation of violence and vandalism over the past four weeks reflects the disturbing truth that the party, which was ousted from power by a mass uprising in August 2024 because of its violence, use of state institutions and law enforcement agencies to carry out enforced disappearances and extrajudicial killings, and corruption, has yet to learn any lessons from its past. While it was expected that the party, whose...]]></description>
-            <link>https://www.newagebd.net/post/editorial/324792/authorities-cannot-afford-to-ignore-rising-violence</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/324792/authorities-cannot-afford-to-ignore-rising-violence</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/4172a149e4a2ebf62f62fbeadbda0b0c_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/4172a149e4a2ebf62f62fbeadbda0b0c_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh must act now to end AIDS]]></title>
-            <description><![CDATA[EVERY year, December 1 is observed as World AIDS Day, reminding the world of the continuing challenge of HIV and AIDS and the collective responsibility to prevent new infections, protect human rights and ensure access to treatment. The 2026 global theme, ‘Ending AIDS Starts with Access,’ makes a particularly important point: access to prevention, testing, treatment, care and protection must be available to everyone...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324790/bangladesh-must-act-now-to-end-aids</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324790/bangladesh-must-act-now-to-end-aids</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/15fed228505bf1aff24b129dcdcc5620_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/15fed228505bf1aff24b129dcdcc5620_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The case for fixing schools before building new ones]]></title>
-            <description><![CDATA[WHENEVER the quality of schooling comes under scrutiny, the instinctive response often involves constructing new buildings, introducing new facilities or announcing another ambitious development initiative. Yet the fundamental question remains largely unanswered: are we failing because we do not have enough schools or because we have failed to make the existing ones work?...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324787/the-case-for-fixing-schools-before-building-new-ones</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324787/the-case-for-fixing-schools-before-building-new-ones</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/912b018c17c2e711d52d225f5cbcd52c_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/912b018c17c2e711d52d225f5cbcd52c_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Women workers in age of automation]]></title>
-            <description><![CDATA[TECHNOLOGICAL upgrade is reshaping the global economy, production systems, labour markets and the skills required for employment. For Bangladesh, where most women’s economic participation is closely tied to the apparel industry, agriculture, informal employment and microenterprise, automation presents both a development opportunity and a social challenge...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324785/women-workers-in-age-of-automation</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324785/women-workers-in-age-of-automation</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202611/73138d87f037bdbb935940089ad5cbde_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202611/73138d87f037bdbb935940089ad5cbde_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Tax, duties cut must benefit consumers]]></title>
-            <description><![CDATA[THIS is disappointing that reduction in taxes and import duties on about 60 essential goods effected in the budget for the 2026–2027 financial year has not provided consumers with much-needed relief amid persistent inflation. The relief still remains largely invisible on the market. This raises a fundamental question that if the government sacrifices revenue to lower prices of...]]></description>
-            <link>https://www.newagebd.net/post/todays-editorial/311865/tax-duties-cut-must-benefit-consumers</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/todays-editorial/311865/tax-duties-cut-must-benefit-consumers</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Enforced disappearances still await justice]]></title>
-            <description><![CDATA[FAMILIES of victims of enforced disappearances wait for justice over incidents that took place during the fallen Awami League’s rule for about a decade and a half, whilst the country observed International Day of the Victims of Enforced Disappearances on August 30. There has, meanwhile, been criticism of the Enforced Disappearance (Prevention and Redress) Bill 2026...]]></description>
-            <link>https://www.newagebd.net/post/todays-editorial/311791/enforced-disappearances-still-await-justice</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/todays-editorial/311791/enforced-disappearances-still-await-justice</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Engaging mediators to recover NPLs not enough]]></title>
-            <link>https://today.thefinancialexpress.com.bd/editorial/engaging-mediators-to-recover-npls-not-enough-1796138054</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/engaging-mediators-to-recover-npls-not-enough-1796138054</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Wed, 02 Dec 2026 06:21:31 GMT</pubDate>
         </item>
     </channel>
 </rss>
