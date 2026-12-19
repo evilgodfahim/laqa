@@ -4,10 +4,32 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 01:49:07 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 07:14:27 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 01:49:07 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 07:14:27 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The wisdom of living: Three timeless questions from Tolstoy]]></title>
+            <description><![CDATA[Leo Tolstoy, a great Russian novelist, short-story writer, moral philosopher and pacifist, wrote an impactful, elegant and priceless short story, Three Questions, which is less than three pages long and less than...]]></description>
+            <link>https://tob.news/the-wisdom-of-living-three-timeless-questions-from-tolstoy/</link>
+            <guid isPermaLink="true">https://tob.news/the-wisdom-of-living-three-timeless-questions-from-tolstoy/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Dr Palto Datta]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 07:13:07 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/tolstoy-900x506.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/tolstoy-900x506.png"/>
+        </item>
+        <item>
+            <title><![CDATA[The US-Iran War: Winning battles, losing the peace]]></title>
+            <description><![CDATA[The Middle East has seen many wars, but one lesson keeps returning: winning battles does not...]]></description>
+            <link>https://tob.news/the-us-iran-war-winning-battles-losing-the-peace/</link>
+            <guid isPermaLink="true">https://tob.news/the-us-iran-war-winning-battles-losing-the-peace/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Brigadier General Mustafa Kamal Rusho (Retd)]]></dc:creator>
+            <pubDate>Sat, 19 Dec 2026 07:13:07 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/09/us-hits-iran-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/us-hits-iran-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[PCA’s ruling on the Indus Waters Treaty]]></title>
             <description><![CDATA[ON AUGUST 31, the Permanent Court of Arbitration in the Hague delivered a landmark judgment, ruling that India cannot unilaterally suspend the Indus Waters Treaty. The judgement has far reaching implications for South Asia’s water security...]]></description>
@@ -4469,26 +4491,6 @@
             <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202612/f4776473989a1babd564e1f33fd6723e_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/f4776473989a1babd564e1f33fd6723e_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Slavery in modern era under invisible chains]]></title>
-            <description><![CDATA[THE abolition of slavery was declared in 1948. Article 4 of the Universal Declaration of Human Rights prohibited slavery and the slave trade. Since then, various international conventions and national laws have reinforced this prohibition. Yet, despite these legal safeguards, slavery has not disappeared; it has merely evolved into different forms...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324971/slavery-in-modern-era-under-invisible-chains</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324971/slavery-in-modern-era-under-invisible-chains</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/d20499b676c9933d0cd5f9b0193a9a91_medium.png" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/d20499b676c9933d0cd5f9b0193a9a91_medium.png"/>
-        </item>
-        <item>
-            <title><![CDATA[The unfinished promise of political change]]></title>
-            <description><![CDATA[WOMEN were not asked in July 2024 whether politics was a suitable space for them. Instead, they suffered oppression, went through the barricades, organised communities, healed the wounded and stood shoulder to shoulder with men demanding justice and respect. Their bravery turned the students’ protest into a national movement. But as political power was redistributed, the gates began to close...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324972/the-unfinished-promise-of-political-change</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324972/the-unfinished-promise-of-political-change</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/7eeb1a3f51676030438ac460e3e0ee9a_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/7eeb1a3f51676030438ac460e3e0ee9a_medium.jpg"/>
         </item>
     </channel>
 </rss>
