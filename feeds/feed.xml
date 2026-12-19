@@ -4,10 +4,18 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 22:34:02 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:49:07 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 22:34:02 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 01:49:07 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[PCA’s ruling on the Indus Waters Treaty]]></title>
+            <description><![CDATA[ON AUGUST 31, the Permanent Court of Arbitration in the Hague delivered a landmark judgment, ruling that India cannot unilaterally suspend the Indus Waters Treaty. The judgement has far reaching implications for South Asia’s water security...]]></description>
+            <link>https://www.newagebd.net/post/today-op-ed/312119/pcas-ruling-on-the-indus-waters-treaty</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/today-op-ed/312119/pcas-ruling-on-the-indus-waters-treaty</guid>
+            <category><![CDATA[OP-ED]]></category>
+            <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Migrants’ job security must be ensured]]></title>
             <description><![CDATA[THAT more than a third of Bangladeshi migrant workers are forced to return home within three months of arriving abroad due to lack of jobs is unacceptable. Sources at several agencies providing services to migrants at airports said around 250–300 Bangladeshis have been returning home empty-handed every day over the...]]></description>
@@ -4481,16 +4489,6 @@
             <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202612/7eeb1a3f51676030438ac460e3e0ee9a_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/7eeb1a3f51676030438ac460e3e0ee9a_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The question of unfinished peace]]></title>
-            <description><![CDATA[HISTORY, the German philosopher Hegel reasoned, does not move in a straight line. Every idea or stage in a society’s development, a thesis, eventually meets its own contradiction, an antithesis born from what the original idea left out. The tension is resolved not by one side defeating the other, but by a synthesis that keeps what was valid in each and discards what was not. Bangladesh’s history with the Chittagong Hill Tracts follows that arc almost exactly...]]></description>
-            <link>https://www.newagebd.net/post/opinion/324974/the-question-of-unfinished-peace</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/324974/the-question-of-unfinished-peace</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/d75e4e0abf9cea9175f3498b148ee7d2_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/d75e4e0abf9cea9175f3498b148ee7d2_medium.jpg"/>
         </item>
     </channel>
 </rss>
