@@ -4,17 +4,56 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 07:14:27 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 13:44:52 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 07:14:27 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 13:44:52 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Inside Karupannya’s factory where work, art and nature meet]]></title>
+            <description><![CDATA[At Karupannya Greenfield Factory in Rangpur, courtyards, water reservoirs and vertical gardens shape a more climate-conscious industrial workplace. Its design has drawn international recognition,...]]></description>
+            <link>https://www.tbsnews.net/features/tales-from-the-edge/inside-karupannyas-factory-where-work-art-and-nature-meet-1637346</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/tales-from-the-edge/inside-karupannyas-factory-where-work-art-and-nature-meet-1637346</guid>
+            <category><![CDATA[Tales from the Edge]]></category>
+            <pubDate>Sat, 19 Dec 2026 13:43:16 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/19/02_11.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/19/02_11.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh needs smarter logistics, not just faster deliveries]]></title>
+            <description><![CDATA[A TRUCK leaves a warehouse on time and reaches its destination as scheduled. Yet the delivery remains inefficient. The wrong items were picked, the order took too long to prepare, or inaccurate inventory records forced an emergency dispatch. The vehicle moved, but the logistics system failed. This is a...]]></description>
+            <link>https://www.newagebd.net/post/opinion/327470/bangladesh-needs-smarter-logistics-not-just-faster-deliveries</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/327470/bangladesh-needs-smarter-logistics-not-just-faster-deliveries</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/55e389d36e557e93be833a2dfdff7bf2_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/55e389d36e557e93be833a2dfdff7bf2_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Fifty-five years after victory, who owns the citizen’s voice?]]></title>
+            <description><![CDATA[EVERY December, as Bangladesh celebrates its victory in the Liberation War, an uncomfortable question deserves renewed attention. Fifty-five years after independence, can an ordinary citizen express a political opinion without first having to establish a political identity? Despite successive democratic struggles and...]]></description>
+            <link>https://www.newagebd.net/post/opinion/327468/fifty-five-years-after-victory-who-owns-the-citizens-voice</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/327468/fifty-five-years-after-victory-who-owns-the-citizens-voice</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/636eabc5da20551a134774e21f38b86b_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/636eabc5da20551a134774e21f38b86b_medium.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Unacceptable delay in probe into attacks on two dailies]]></title>
+            <description><![CDATA[A YEAR has passed since the violent attacks on two national dailies, The Daily Star and Prothom Alo, on December 18, 2025, but the process of legal accountability remains stalled, with little progress in the investigations. The attacks followed the death of Sharif Osman Hadi, a notable face of the July uprising and...]]></description>
+            <link>https://www.newagebd.net/post/editorial/327473/unacceptable-delay-in-probe-into-attacks-on-two-dailies</link>
+            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/327473/unacceptable-delay-in-probe-into-attacks-on-two-dailies</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://outspoken.newagebd.com/files/img/202612/924afd5c414f8c2ce54b392bdc1d9256_medium.jpg" medium="image"/>
+            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/924afd5c414f8c2ce54b392bdc1d9256_medium.jpg"/>
+        </item>
         <item>
             <title><![CDATA[The wisdom of living: Three timeless questions from Tolstoy]]></title>
             <description><![CDATA[Leo Tolstoy, a great Russian novelist, short-story writer, moral philosopher and pacifist, wrote an impactful, elegant and priceless short story, Three Questions, which is less than three pages long and less than...]]></description>
             <link>https://tob.news/the-wisdom-of-living-three-timeless-questions-from-tolstoy/</link>
             <guid isPermaLink="true">https://tob.news/the-wisdom-of-living-three-timeless-questions-from-tolstoy/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr Palto Datta]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 07:13:07 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/tolstoy-900x506.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/tolstoy-900x506.png"/>
@@ -25,7 +64,6 @@
             <link>https://tob.news/the-us-iran-war-winning-battles-losing-the-peace/</link>
             <guid isPermaLink="true">https://tob.news/the-us-iran-war-winning-battles-losing-the-peace/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Brigadier General Mustafa Kamal Rusho (Retd)]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 07:13:07 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/09/us-hits-iran-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/us-hits-iran-600x338.jpg"/>
@@ -4452,45 +4490,6 @@
             <pubDate>Thu, 03 Dec 2026 08:28:41 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/Untitled-900x506.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Untitled-900x506.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Labour productivity, wage and competitiveness]]></title>
-            <description><![CDATA[Globalisation and an open market economy require countries and their economies to compete with one another....]]></description>
-            <link>https://tob.news/labour-productivity-wage-and-competitiveness/</link>
-            <guid isPermaLink="true">https://tob.news/labour-productivity-wage-and-competitiveness/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Thu, 03 Dec 2026 08:28:41 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/09/Rate-cut-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/Rate-cut-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Disability inclusion is an economic necessity, not an act of charity]]></title>
-            <description><![CDATA[Excluding persons with disabilities from the workforce means losing valuable skills, productivity and economic potential that Bangladesh can no longer afford to overlook]]></description>
-            <link>https://www.tbsnews.net/thoughts/disability-inclusion-economic-necessity-not-act-charity-1621966</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/disability-inclusion-economic-necessity-not-act-charity-1621966</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Thu, 03 Dec 2026 08:29:52 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/03/whatsapp_image_2026-12-02_at_15.54.45_1.jpeg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/03/whatsapp_image_2026-12-02_at_15.54.45_1.jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s quiet bull market and how to spot the next re-rating]]></title>
-            <link>https://www.tbsnews.net/thoughts/bangladeshs-quiet-bull-market-and-how-spot-next-re-rating-1621241</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/bangladeshs-quiet-bull-market-and-how-spot-next-re-rating-1621241</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Thu, 03 Dec 2026 08:29:52 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/02/stocks_dse_11.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/02/stocks_dse_11.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[A strong mandate, but where is govt’s resolve?]]></title>
-            <description><![CDATA[WHAT does it say about a country’s stability when a foreign leader decides to keep off his visit because of political violence? Malaysia’s prime minister Anwar Ibrahim’s decision to postpone his Bangladesh visit citing unrest raises the question. He announced the decision in a posting on his verified Facebook wall about 10:30am Bangladesh time on November 30...]]></description>
-            <link>https://www.newagebd.net/post/opinion/325119/a-strong-mandate-but-where-is-govts-resolve</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325119/a-strong-mandate-but-where-is-govts-resolve</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/f4776473989a1babd564e1f33fd6723e_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/f4776473989a1babd564e1f33fd6723e_medium.jpg"/>
         </item>
     </channel>
 </rss>
