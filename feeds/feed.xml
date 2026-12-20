@@ -4,17 +4,145 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 14:59:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 19:03:15 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 14:59:54 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 19:03:15 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[6 fragrances to wrap you in winter warmth]]></title>
+            <description><![CDATA[Whether you prefer the comforting sweetness of vanilla or the richness of something darker and woodier, here are six fragrances worth exploring this winter]]></description>
+            <link>https://www.tbsnews.net/features/brands/6-fragrances-wrap-you-winter-warmth-1638651</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/brands/6-fragrances-wrap-you-winter-warmth-1638651</guid>
+            <category><![CDATA[Brands]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:01:43 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/bvlgari_black_parfum_on_volcanic_rock.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/bvlgari_black_parfum_on_volcanic_rock.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Kalidas Sandesh: Tangail’s GI-tagged sweet that stays true to its roots]]></title>
+            <link>https://www.tbsnews.net/features/panorama/kalidas-sandesh-tangails-gi-tagged-sweet-stays-true-its-roots-1638421</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/kalidas-sandesh-tangails-gi-tagged-sweet-stays-true-its-roots-1638421</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:01:43 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/img-20261219-wa0043.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/img-20261219-wa0043.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[World Meditation Day: From inner peace to social harmony]]></title>
+            <link>https://www.tbsnews.net/thoughts/world-meditation-day-inner-peace-social-harmony-1638406</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/world-meditation-day-inner-peace-social-harmony-1638406</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:01:43 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/medi.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/20/medi.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Containing Ramadan price hike]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/containing-ramadan-price-hike-1797778265</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/containing-ramadan-price-hike-1797778265</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Lifting housing sector  out of a slump]]></title>
+            <description><![CDATA[Bangladesh's real estate business has been going through a prolonged slump with little sign of recovery. According to media reports, sales of high-end and mid-range apartments have fallen by 40 to 50 per cent in three years. Strangely though, prices have not declined with lower demand. On the contrary, they...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/lifting-housing-sector-out-of-a-slump-1797778342</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/lifting-housing-sector-out-of-a-slump-1797778342</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[From mobile libraries and book swap to national reading movement]]></title>
+            <description><![CDATA[At times a small step by an individual or a small group of like-minded people can prove to be a giant leap for the entire nation. This happens because the act unlocks the potential that awaited such a Midas touch. The national book swap festival still in its infancy is...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/from-mobile-libraries-and-book-swap-to-national-reading-movement-1797778374</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/from-mobile-libraries-and-book-swap-to-national-reading-movement-1797778374</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The cost of silence on HIV]]></title>
+            <description><![CDATA[Silence has a price. When a subject remains undiscussed at home, receives inadequate attention in educational institutions and is surrounded by fear even within healthcare settings, it can eventually become a serious public health concern. Bangladesh's latest HIV figures bring this uncomfortable reality into focus.According to the health authorities, Bangladesh...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/the-cost-of-silence-on-hiv-1797778402</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/the-cost-of-silence-on-hiv-1797778402</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Elimination of child labour]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/elimination-of-child-labour-1797778429</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/elimination-of-child-labour-1797778429</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Focus on care economy a must]]></title>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/focus-on-care-economy-a-must-1797778509</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/focus-on-care-economy-a-must-1797778509</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sidewalk Traders Must  Be Rehabilitated Before Eviction Drive]]></title>
+            <description><![CDATA[Whenever traffic congestion or pedestrian safety dominates headlines in Bangladesh's cities, municipal]]></description>
+            <link>https://dailyasianage.com/news/361352/sidewalk-traders-must--be-rehabilitated-before-eviction-drive</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361352/sidewalk-traders-must--be-rehabilitated-before-eviction-drive</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Extortion on Highways Spikes Daily Essentials' Prices]]></title>
+            <description><![CDATA[Consumers across Bangladesh are bearing the brunt of]]></description>
+            <link>https://dailyasianage.com/news/361353/extortion-on-highways-spikes-daily-essentials-prices</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361353/extortion-on-highways-spikes-daily-essentials-prices</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dust and Noise Pollution: Silent Killers of Our Cities and Towns]]></title>
+            <description><![CDATA[Osman Gani]]></description>
+            <link>https://dailyasianage.com/news/361351/dust-and-noise-pollution-silent-killers-of-our-cities-and-towns</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361351/dust-and-noise-pollution-silent-killers-of-our-cities-and-towns</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:53 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1797790472_1.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1797790472_1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Foreign Debts Unleash Relentless Drains on National Reserves]]></title>
+            <description><![CDATA[Jamal Uddin Sarker]]></description>
+            <link>https://dailyasianage.com/news/361350/foreign-debts-unleash-relentless-drains-on-national-reserves</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361350/foreign-debts-unleash-relentless-drains-on-national-reserves</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:53 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1797790426_1.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1797790426_1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s Economic Slowdown and Risks Ahead]]></title>
+            <description><![CDATA[Dr. Mohammed A. Rab]]></description>
+            <link>https://dailyasianage.com/news/361349/bangladeshs-economic-slowdown-and-risks-ahead</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361349/bangladeshs-economic-slowdown-and-risks-ahead</guid>
+            <category><![CDATA[OP-ED]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:57 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1797790354_9.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1797790354_9.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[How Much of Climate Finance Will Actually Reach Coastal Regions?]]></title>
+            <description><![CDATA[Shafiqul Islam Khokon]]></description>
+            <link>https://dailyasianage.com/news/361348/how-much-of-climate-finance-will-actually-reach-coastal-regions</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361348/how-much-of-climate-finance-will-actually-reach-coastal-regions</guid>
+            <category><![CDATA[OP-ED]]></category>
+            <pubDate>Sun, 20 Dec 2026 19:02:57 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1797790297_3.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1797790297_3.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Money in politics and the political economy of unequal development]]></title>
             <description><![CDATA[Over the years, Bangladesh’s growth has lifted many above the poverty line, but the distance between the top and the bottom has also increasingly widened. According to Household Income and Expenditure Survey...]]></description>
             <link>https://tob.news/money-in-politics-and-the-political-economy-of-unequal-development/</link>
             <guid isPermaLink="true">https://tob.news/money-in-politics-and-the-political-economy-of-unequal-development/</guid>
             <category><![CDATA[Analysis]]></category>
-            <dc:creator><![CDATA[Aminul Ehsan Anan]]></dc:creator>
             <pubDate>Sun, 20 Dec 2026 14:58:24 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/wealth-inequality-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/wealth-inequality-900x506.jpg"/>
@@ -4356,146 +4484,6 @@
             <guid isPermaLink="true">https://dailyasianage.com/news/360902/working-women-need-more-support-from-families-and-corporate-functionaries</guid>
             <category><![CDATA[Editorial]]></category>
             <pubDate>Fri, 04 Dec 2026 22:54:54 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Independent Mass Media Serves As a Pillar for Smooth Statecraft]]></title>
-            <description><![CDATA[Rafiqul Islam Pintu]]></description>
-            <link>https://dailyasianage.com/news/360903/independent-mass-media-serves-as-a-pillar-for-smooth-statecraft</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360903/independent-mass-media-serves-as-a-pillar-for-smooth-statecraft</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 04 Dec 2026 22:54:54 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Civilians in Middle East Slam US for Stimulating Infirmities in Gulf Zone]]></title>
-            <description><![CDATA[Ahmad Ishmael Wahhab]]></description>
-            <link>https://dailyasianage.com/news/360901/civilians-in-middle-east-slam-us-for-stimulating-infirmities-in-gulf-zone</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360901/civilians-in-middle-east-slam-us-for-stimulating-infirmities-in-gulf-zone</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796403339_0.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796403339_0.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Farmers Still Don't Get Fair Prices for Their Crops]]></title>
-            <description><![CDATA[Kamrul Islam]]></description>
-            <link>https://dailyasianage.com/news/360900/farmers-still-dont-get-fair-prices-for-their-crops</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/360900/farmers-still-dont-get-fair-prices-for-their-crops</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Fri, 04 Dec 2026 22:54:59 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796403278_4.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796403278_4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The silent danger on Dhaka’s streets]]></title>
-            <description><![CDATA[Step out onto any street in Dhaka during the morning rush, and you are immediately immersed...]]></description>
-            <link>https://tob.news/the-silent-danger-on-dhakas-streets/</link>
-            <guid isPermaLink="true">https://tob.news/the-silent-danger-on-dhakas-streets/</guid>
-            <category><![CDATA[Analysis]]></category>
-            <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/06/Old-Dhaka.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/06/Old-Dhaka.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Midterms, madness, and mayhem]]></title>
-            <description><![CDATA[Perhaps a necessary tragedy of existing in a hyper-connected world is realising that someone else’s political...]]></description>
-            <link>https://tob.news/midterms-madness-and-mayhem/</link>
-            <guid isPermaLink="true">https://tob.news/midterms-madness-and-mayhem/</guid>
-            <category><![CDATA[Analysis]]></category>
-            <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/10/US-Midterm-Elections-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/US-Midterm-Elections-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Death of a young man triggers our obsession with conspiracy theories!]]></title>
-            <description><![CDATA[This is what happens when we have read or seen too many books about secret plots...]]></description>
-            <link>https://tob.news/death-of-a-young-man-triggers-our-obsession-with-conspiracy-theories/</link>
-            <guid isPermaLink="true">https://tob.news/death-of-a-young-man-triggers-our-obsession-with-conspiracy-theories/</guid>
-            <category><![CDATA[Analysis]]></category>
-            <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/10/Tahsif-Souri-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/Tahsif-Souri-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ahead of midterms: Trump’s voting restrictions fuel fear]]></title>
-            <description><![CDATA[Trump has a history of challenging unfavourable election results, notably falsely blaming his 2020 defeat by...]]></description>
-            <link>https://tob.news/ahead-of-us-midterms-trumps-voting-restrictions-fuel-fear/</link>
-            <guid isPermaLink="true">https://tob.news/ahead-of-us-midterms-trumps-voting-restrictions-fuel-fear/</guid>
-            <category><![CDATA[Analysis]]></category>
-            <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/10/Trump-6-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/Trump-6-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Research credibility matters more than publication counts]]></title>
-            <description><![CDATA[THE true standing of a is defined by the quality of its knowledge, the credibility of its research and its commitment to truth. Research exists to create reliable knowledge that contributes to science, society and human welfare. This raises an urgent question for Bangladesh’s higher education sector: as research...]]></description>
-            <link>https://www.newagebd.net/post/today-op-ed/312420/research-credibility-matters-more-than-publication-counts</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/today-op-ed/312420/research-credibility-matters-more-than-publication-counts</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gas beneath feet and billions we chose to import]]></title>
-            <description><![CDATA[BANGLADESH has spent years looking for gas in wrong places, not necessarily geographically, but politically. While the country has increasingly turned to expensive imported liquefied natural gas to keep industries, power plants and fertiliser factories running, a substantial domestic gas resource has remained stranded in Bhola. The irony is difficult to ignore: the country did not simply fail to find an alternative to imported energy. It appears to have postponed an alternative that was already known to exist...]]></description>
-            <link>https://www.newagebd.net/post/today-op-ed/312291/gas-beneath-feet-and-billions-we-chose-to-import</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/today-op-ed/312291/gas-beneath-feet-and-billions-we-chose-to-import</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reeling in reels]]></title>
-            <description><![CDATA[SHORT videos dubbed as reels are engaging millions of people, especially the young generation, every moment. It is dopamine and algorithms behind the reels that are at play to snatch away time from them. People are drawn into the hook by easy, immediate rewards of self-gratification and the more they are so, the hungrier they become to make life increasingly thrilled and ultra-motivated. Routine life — reading, resting, pausing for some time to ponder, meeting people or sitting cosily at the twilight in the living room and sipping tea with the family — feel like biting some stale bread to them...]]></description>
-            <link>https://www.newagebd.net/post/today-op-ed/312290/reeling-in-reels</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/today-op-ed/312290/reeling-in-reels</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[India must respect Bangladesh’s sovereignty in the Hasina extradition issue]]></title>
-            <description><![CDATA[India’s reported suggestion that ousted Prime Minister Sheikh Hasina should be given an opportunity for a retrial or appeal in Bangladesh has raised serious questio...]]></description>
-            <link>https://bangladeshpost.net/posts/india-must-respect-bangladesh-s-sovereignty-in-the-hasina-extradition-issue-175664</link>
-            <guid isPermaLink="true">https://bangladeshpost.net/posts/india-must-respect-bangladesh-s-sovereignty-in-the-hasina-extradition-issue-175664</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 04 Dec 2026 15:34:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[HSC results debacle: An unvarnished reality]]></title>
-            <description><![CDATA[The publication of the 2026 Higher Secondary Certificate (HSC) and equivalent examination results has sent shockwaves...]]></description>
-            <link>https://tob.news/hsc-results-debacle-an-unvarnished-reality/</link>
-            <guid isPermaLink="true">https://tob.news/hsc-results-debacle-an-unvarnished-reality/</guid>
-            <category><![CDATA[Analysis]]></category>
-            <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/11/HSC-exam-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/HSC-exam-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Strengthening due diligence: Implementation in Bangladesh’s textile sector]]></title>
-            <description><![CDATA[Workers keep the wheels of development moving in Bangladesh. Ensuring workplace safety is essential for sustaining the country’s economic growth and global competitiveness. Bangladesh continues its rapid industrialisation – particularly in the...]]></description>
-            <link>https://tob.news/strengthening-due-diligence-implementation-in-bangladeshs-textile-sector/</link>
-            <guid isPermaLink="true">https://tob.news/strengthening-due-diligence-implementation-in-bangladeshs-textile-sector/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Fri, 04 Dec 2026 06:55:17 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/11/RMG-1-900x506.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/RMG-1-900x506.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Global exposure, national identity: Shaping Bangladesh’s future generation]]></title>
-            <description><![CDATA[Whilst previously we had defined our world in physical terms, technological, social media and artificial intelligence,...]]></description>
-            <link>https://tob.news/global-exposure-national-identity-shaping-bangladeshs-future-generation/</link>
-            <guid isPermaLink="true">https://tob.news/global-exposure-national-identity-shaping-bangladeshs-future-generation/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Fri, 04 Dec 2026 06:55:17 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/12/youth-leadership-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/youth-leadership-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[West Lake Restaurant : One pot, two broths and plenty of reasons to go back]]></title>
-            <description><![CDATA[Hotpot is slow food, made for long conversations and reaching across the table, and the space encourages just that. The staff were friendly and patient with a table clearly unsure of what it was...]]></description>
-            <link>https://www.tbsnews.net/features/food/west-lake-restaurant-one-pot-two-broths-and-plenty-reasons-go-back-1622576</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/food/west-lake-restaurant-one-pot-two-broths-and-plenty-reasons-go-back-1622576</guid>
-            <category><![CDATA[Food]]></category>
-            <pubDate>Fri, 04 Dec 2026 06:55:23 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/03/whatsapp_image_2026-12-03_at_5.55.03_pm_1.jpeg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/03/whatsapp_image_2026-12-03_at_5.55.03_pm_1.jpeg"/>
         </item>
     </channel>
 </rss>
