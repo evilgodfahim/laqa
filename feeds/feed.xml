@@ -4,10 +4,32 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 01:49:07 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 08:10:38 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 01:49:07 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 08:10:38 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[History repeating itself? Déjà Vu in Bangladesh and Tunisia]]></title>
+            <description><![CDATA[On a cold morning last week, over a steaming mug of coffee, I was reading Larbi Sadiki’s article, ‘Tunisia is in revolt again, but this time it is different’, published in Al...]]></description>
+            <link>https://tob.news/history-repeating-itself-deja-vu-in-bangladesh-and-tunisia/</link>
+            <guid isPermaLink="true">https://tob.news/history-repeating-itself-deja-vu-in-bangladesh-and-tunisia/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Rajib Nandy]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 08:05:24 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/tunisia-900x506.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/tunisia-900x506.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Basel and Hong Kong Conventions: The paradox of environmental compliance]]></title>
+            <description><![CDATA[Bangladesh’s notification to the Basel Secretariat in October 2026 of its intention to rely on the...]]></description>
+            <link>https://tob.news/basel-and-hong-kong-conventions-the-paradox-of-environmental-compliance/</link>
+            <guid isPermaLink="true">https://tob.news/basel-and-hong-kong-conventions-the-paradox-of-environmental-compliance/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Mohiuddin Abdul Kadir]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 08:05:24 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/09/Tugboat-1-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/Tugboat-1-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[The silent danger on Dhaka’s streets]]></title>
             <description><![CDATA[Step out onto any street in Dhaka during the morning rush, and you are immediately immersed...]]></description>
@@ -4477,24 +4499,6 @@
             <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202612/0c42c037efcf609c60b8ea3048ef7409_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/0c42c037efcf609c60b8ea3048ef7409_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Deplorable govt negligence in protecting migrants’ rights]]></title>
-            <description><![CDATA[MIGRANT workers are a vital contributor to the economy, remitting home $2.94 billion in November 2026 alone, yet their rights, safety and pleas for help in times of distress remain largely unheard by the government. Between 2023 and this September, at least 18,517 Bangladeshi migrant workers, including 4,068 in the first nine months of 2026 alone, died abroad. Saudi Arabia, the largest destination for Bangladeshi migrants...]]></description>
-            <link>https://www.newagebd.net/post/editorial/325240/deplorable-govt-negligence-in-protecting-migrants-rights</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325240/deplorable-govt-negligence-in-protecting-migrants-rights</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/45728e0cf4431935e964414e45f55b47_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/45728e0cf4431935e964414e45f55b47_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Govt should end extortion, prowl of intermediaries]]></title>
-            <description><![CDATA[BUSINESS leaders and market analysts as well as traders have put goods prices increase down to rampant extortion and unchecked dominance of intermediaries, noting that there is no scope for prices to increase if the supply remains smooth. This is not the first time that they have made such observations. They earlier did, perhaps one group at a time. But this time they...]]></description>
-            <link>https://www.newagebd.net/post/todays-editorial/312117/govt-should-end-extortion-prowl-of-intermediaries</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/todays-editorial/312117/govt-should-end-extortion-prowl-of-intermediaries</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
