@@ -4,17 +4,27 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 08:16:46 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 16:26:03 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 08:16:46 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 16:26:03 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Tobacco control: An imperative for achieving the SDGs]]></title>
+            <description><![CDATA[Every day, an estimated 550 people in Bangladesh die from tobacco-related diseases, bringing the annual death toll to nearly 200,000. Yet tobacco products remain widely affordable, while the implementation of a strengthened...]]></description>
+            <link>https://tob.news/tobacco-control-an-imperative-for-achieving-the-sdgs/</link>
+            <guid isPermaLink="true">https://tob.news/tobacco-control-an-imperative-for-achieving-the-sdgs/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Md Fardaus Mobarok]]></dc:creator>
+            <pubDate>Tue, 22 Dec 2026 15:19:47 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/05/World-No-tobacco-day.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/05/World-No-tobacco-day.jpg"/>
+        </item>
         <item>
             <title><![CDATA[If Delhi pulls the strings, did it pull Jamaat’s too?]]></title>
             <description><![CDATA[Mia Golam Parwar, secretary general of Bangladesh Jamaat-e-Islami, recently claimed that despite gaining independence 56 years ago, Bangladesh has made little progress and that both the country’s political leadership and electoral process...]]></description>
             <link>https://tob.news/if-delhi-pulls-the-strings-did-it-pull-jamaats-too/</link>
             <guid isPermaLink="true">https://tob.news/if-delhi-pulls-the-strings-did-it-pull-jamaats-too/</guid>
             <category><![CDATA[Analysis]]></category>
-            <dc:creator><![CDATA[Emdadul Hoque Howlader]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 06:11:36 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/04/Golam-Parwar.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/04/Golam-Parwar.jpg"/>
@@ -25,7 +35,6 @@
             <link>https://tob.news/beyond-shutdowns-why-is-a-coordinated-defence-against-banking-cyberattacks-needed/</link>
             <guid isPermaLink="true">https://tob.news/beyond-shutdowns-why-is-a-coordinated-defence-against-banking-cyberattacks-needed/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Shafi Mawla]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 08:11:40 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/cybersecurity-1-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/cybersecurity-1-900x506.jpg"/>
@@ -36,7 +45,6 @@
             <link>https://tob.news/strategic-autonomy-in-action-what-modis-mous-really-signal/</link>
             <guid isPermaLink="true">https://tob.news/strategic-autonomy-in-action-what-modis-mous-really-signal/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Prof. Sujit Kumar Datta]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 08:11:40 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/01/india-eu.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/01/india-eu.jpg"/>
@@ -47,7 +55,6 @@
             <link>https://tob.news/why-a-trade-deal-with-canada-should-be-bangladeshs-next-strategic-priority/</link>
             <guid isPermaLink="true">https://tob.news/why-a-trade-deal-with-canada-should-be-bangladeshs-next-strategic-priority/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Washim Ahmed]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 08:11:40 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/bangladesh-canada-600x338.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/bangladesh-canada-600x338.png"/>
@@ -58,7 +65,6 @@
             <link>https://tob.news/living-the-way-of-life-portrayed-in-literature/</link>
             <guid isPermaLink="true">https://tob.news/living-the-way-of-life-portrayed-in-literature/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Navid Alam]]></dc:creator>
             <pubDate>Tue, 22 Dec 2026 08:11:40 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/literature-600x338.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/literature-600x338.png"/>
@@ -4489,14 +4495,6 @@
             <guid isPermaLink="true">https://www.newagebd.net/post/today-op-ed/312580/drift-towards-water-bankruptcy</guid>
             <category><![CDATA[OP-ED]]></category>
             <pubDate>Sun, 06 Dec 2026 02:53:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Dreaming in English: Bangladesh and Vietnam]]></title>
-            <description><![CDATA[NEITHER our aspirations for English nor our concerns about harnessing the global lingua franca are likely to disappear anytime soon — in Bangladesh or elsewhere in the Global South. We keep dreaming big and hoping to advance through English, yet numerous challenges constrain those dreams. The story of...]]></description>
-            <link>https://www.newagebd.net/post/today-op-ed/312419/dreaming-in-english-bangladesh-and-vietnam</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/today-op-ed/312419/dreaming-in-english-bangladesh-and-vietnam</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
