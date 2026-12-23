@@ -4,10 +4,32 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 01:56:44 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 08:05:58 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 01:56:44 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 08:05:58 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Cybersecurity in Bangladesh’s banking sector]]></title>
+            <description><![CDATA[The recent suspension of digital banking services by several major banks in Bangladesh should serve as a wake-up call for the country’s financial sector. Reports of cybersecurity threats affecting financial institutions, including...]]></description>
+            <link>https://tob.news/cybersecurity-in-bangladeshs-banking-sector/</link>
+            <guid isPermaLink="true">https://tob.news/cybersecurity-in-bangladeshs-banking-sector/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Saleh Bari]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 08:01:50 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2025/12/cybersecurity-1.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2025/12/cybersecurity-1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Where is the world actually heading?]]></title>
+            <description><![CDATA[Many Hegelian sociologists, including American political philosopher Francis Fukuyama, wrongly apprehended that following the end of...]]></description>
+            <link>https://tob.news/where-is-the-world-actually-heading/</link>
+            <guid isPermaLink="true">https://tob.news/where-is-the-world-actually-heading/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Dr. Siddhartha Shankar Joarder]]></dc:creator>
+            <pubDate>Wed, 23 Dec 2026 08:01:50 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/11/Blackout-in-Ukraine-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Blackout-in-Ukraine-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Bomb blasts and arson attacks: Public safety cannot be taken lightly]]></title>
             <link>https://bangladeshpost.net/posts/bomb-blasts-and-arson-attacks-public-safety-cannot-be-taken-lightly-173638</link>
@@ -4468,24 +4490,6 @@
             <pubDate>Sun, 06 Dec 2026 19:41:35 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1796581022_0.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1796581022_0.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Microplastics in our food chain: Prevention must begin now]]></title>
-            <description><![CDATA[The detection of microplastics in fresh and dried fish, water and sediments across different parts of the country is a deeply concerning development that demands urgent attention from the government and all relevant stakeholders. As per media reports, the recent studies by resear...]]></description>
-            <link>https://bangladeshpost.net/posts/microplastics-in-our-food-chain-prevention-must-begin-now-175199</link>
-            <guid isPermaLink="true">https://bangladeshpost.net/posts/microplastics-in-our-food-chain-prevention-must-begin-now-175199</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:41:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The July Revolution’s unfinished promise]]></title>
-            <description><![CDATA[In 2024, during the summer months, Bangladesh saw more than just a student uprising. It saw the emergence of the national conscience. Youngsters left university campuses, stepped out of the comfort of...]]></description>
-            <link>https://tob.news/the-july-revolutions-unfinished-promise/</link>
-            <guid isPermaLink="true">https://tob.news/the-july-revolutions-unfinished-promise/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 06 Dec 2026 10:45:20 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2025/07/SUS-Graffiti-07-scaled.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2025/07/SUS-Graffiti-07-scaled.jpg"/>
         </item>
     </channel>
 </rss>
