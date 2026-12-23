@@ -4,10 +4,26 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 21:48:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 01:56:44 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 22 Dec 2026 21:48:55 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 01:56:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Bomb blasts and arson attacks: Public safety cannot be taken lightly]]></title>
+            <link>https://bangladeshpost.net/posts/bomb-blasts-and-arson-attacks-public-safety-cannot-be-taken-lightly-173638</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/bomb-blasts-and-arson-attacks-public-safety-cannot-be-taken-lightly-173638</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Wed, 23 Dec 2026 01:56:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Bangladeshi intl. students in Australia: Opportunities, Challenges and Shared Responsibilities]]></title>
+            <link>https://bangladeshpost.net/posts/bangladeshi-intl-students-in-australia-opportunities-challenges-and-shared-responsibilities-174669</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/bangladeshi-intl-students-in-australia-opportunities-challenges-and-shared-responsibilities-174669</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Wed, 23 Dec 2026 01:56:41 GMT</pubDate>
+            <media:content url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6ad767ec1e2f5.png" medium="image"/>
+            <media:thumbnail url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6ad767ec1e2f5.png"/>
+        </item>
         <item>
             <title><![CDATA[Restructuring credit portfolios of banks]]></title>
             <link>https://today.thefinancialexpress.com.bd/editorial/restructuring-credit-portfolios-of-banks-1797955577</link>
@@ -4470,26 +4486,6 @@
             <pubDate>Sun, 06 Dec 2026 10:45:20 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2025/07/SUS-Graffiti-07-scaled.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2025/07/SUS-Graffiti-07-scaled.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Are unenforced environmental laws silently choking the capital?]]></title>
-            <description><![CDATA[Like most rapidly growing cities, Dhaka has invested in new infrastructure in an attempt to modernise....]]></description>
-            <link>https://tob.news/are-unenforced-environmental-laws-silently-choking-the-capital/</link>
-            <guid isPermaLink="true">https://tob.news/are-unenforced-environmental-laws-silently-choking-the-capital/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 06 Dec 2026 10:40:20 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/07/waterlogging-1.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/07/waterlogging-1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Turning Bangladesh's renewable potential into energy independence]]></title>
-            <description><![CDATA[Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and...]]></description>
-            <link>https://www.tbsnews.net/thoughts/turning-bangladeshs-renewable-potential-energy-independence-1624651</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/turning-bangladeshs-renewable-potential-energy-independence-1624651</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Sun, 06 Dec 2026 11:11:31 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/teesta_solar_plant_project_1_1.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/teesta_solar_plant_project_1_1.jpg"/>
         </item>
     </channel>
 </rss>
