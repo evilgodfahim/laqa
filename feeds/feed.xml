@@ -4,10 +4,111 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 16:11:11 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 21:48:49 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 16:11:11 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 21:48:49 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[When digital banking goes dark]]></title>
+            <description><![CDATA[In a single weekend, more than two dozen Bangladeshi banks suspended their digital services amid fears of cyberattacks. Banks must move beyond temporary service shutdowns and strengthen their...]]></description>
+            <link>https://www.tbsnews.net/thoughts/when-digital-banking-goes-dark-1641646</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/when-digital-banking-goes-dark-1641646</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:43:02 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/digital_banking_1_0_1.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/digital_banking_1_0_1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bangladesh’s sukuk market needs rules before it grows]]></title>
+            <link>https://www.tbsnews.net/thoughts/bangladeshs-sukuk-market-needs-rules-it-grows-1641641</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/bangladeshs-sukuk-market-needs-rules-it-grows-1641641</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:43:02 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/bangladesh_bank_bb_central_bank_2.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/bangladesh_bank_bb_central_bank_2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[As Dhaka runs short of playgrounds, Aftabnagar’s turf industry boom]]></title>
+            <link>https://www.tbsnews.net/features/panorama/dhaka-runs-short-playgrounds-aftabnagars-turf-industry-boom-1641626</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/dhaka-runs-short-playgrounds-aftabnagars-turf-industry-boom-1641626</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:43:02 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/lead_photo_1.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/lead_photo_1.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[The AI cyber storm has reached Bangladesh’s unguarded doors]]></title>
+            <link>https://www.tbsnews.net/features/panorama/ai-cyber-storm-has-reached-bangladeshs-unguarded-doors-1641631</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/ai-cyber-storm-has-reached-bangladeshs-unguarded-doors-1641631</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:43:02 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/08_panorama_cyber_security_copy.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/08_panorama_cyber_security_copy.png"/>
+        </item>
+        <item>
+            <title><![CDATA[How AI is raising cybersecurity risks for digital banking]]></title>
+            <link>https://www.tbsnews.net/features/panorama/how-ai-raising-cybersecurity-risks-digital-banking-1641636</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/how-ai-raising-cybersecurity-risks-digital-banking-1641636</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:43:02 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/ai_cybersecurity_reuters.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/ai_cybersecurity_reuters.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Banks must treat cybersecurity as a national security priority]]></title>
+            <link>https://www.tbsnews.net/thoughts/banks-must-treat-cybersecurity-national-security-priority-1640856</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/banks-must-treat-cybersecurity-national-security-priority-1640856</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:43:02 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/23/untitled-2_0_1_0.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/23/untitled-2_0_1_0.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Intelligent lending: a financing architecture of digital bank]]></title>
+            <link>https://today.thefinancialexpress.com.bd/views-reviews/intelligent-lending-a-financing-architecture-of-digital-bank-1798038531</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-reviews/intelligent-lending-a-financing-architecture-of-digital-bank-1798038531</guid>
+            <category><![CDATA[Views & Reviews]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:46:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[When going cashless defeats its purpose]]></title>
+            <description><![CDATA[The reported surge in payments through interoperable Bangla QR could have been celebrated as the next frontier in digital commerce. Instead, it has raised questions about whether users have found a new avenue for arbitrage.
+The root cause is simple: merchant payments have been made free for users while fees...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/views-reviews/when-going-cashless-defeats-its-purpose-1798038591</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-reviews/when-going-cashless-defeats-its-purpose-1798038591</guid>
+            <category><![CDATA[Views & Reviews]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:46:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Countering AI-driven cyberattacks]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/countering-ai-driven-cyberattacks-1798037708</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/countering-ai-driven-cyberattacks-1798037708</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:46:29 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Cracks in banks' cyber defences]]></title>
+            <description><![CDATA[A wave of cyber attacks on banks and financial institutions over the last few weeks has paralysed online  banking services in Bangladesh. According to Bangladesh Bank, 12 state-owned and private banks, one non-bank financial institution and a mobile financial service (MFS) provider were targeted. The affected banks are yet to...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/cracks-in-banks-cyber-defences-1798037768</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/cracks-in-banks-cyber-defences-1798037768</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:46:29 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Educated minds, unchanged practices]]></title>
+            <description><![CDATA[From primary school textbooks to university classrooms, we have been repeatedly informed that dowry is a social evil. We have written essays, participated in debates and raised slogans against this social curse. Yet, when it comes to real-life decisions, many educated people fail to practise what they have learned.The contradiction...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/educated-minds-unchanged-practices-1798037798</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/educated-minds-unchanged-practices-1798037798</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:46:29 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Renovating road near Ahsan Manzil]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/renovating-road-near-ahsan-manzil-1798037878</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/renovating-road-near-ahsan-manzil-1798037878</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Wed, 23 Dec 2026 21:46:29 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Dhaka-Chattogram Economic Corridor: Think beyond construction cost, build for generations]]></title>
             <description><![CDATA[Bangladesh needs a fully elevated, multimodal expressway along the entire corridor, implemented by the Roads and Highways Department, to safeguard its economic lifeline]]></description>
@@ -4385,112 +4486,6 @@
             <pubDate>Sun, 06 Dec 2026 19:40:38 GMT</pubDate>
             <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/tin_bigha_corridor_tinbighaa_kriddor_05.jpg" medium="image"/>
             <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/tin_bigha_corridor_tinbighaa_kriddor_05.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why early warning should top Bangladesh’s BIMSTEC agenda]]></title>
-            <link>https://www.tbsnews.net/thoughts/why-early-warning-should-top-bangladeshs-bimstec-agenda-1625261</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/why-early-warning-should-top-bangladeshs-bimstec-agenda-1625261</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:40:38 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/ctg_cyclone_mokhaweather_photo_26_1.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/06/ctg_cyclone_mokhaweather_photo_26_1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Drug price regulation needs urgent overhaul]]></title>
-            <description><![CDATA[THE recent increase in prices of about 1,200 medicines by up to 100 per cent has left millions dependent on life-saving drugs in jeopardy. The average price increase is, as New Age reported on December 6, around 10 per cent. But, prices of some medicines used to treat diseases such as diabetes, epilepsy, asthma, heart diseases and other chronic illnesses have doubled. One manufacturer, among the 57 companies that have marked...]]></description>
-            <link>https://www.newagebd.net/post/editorial/325677/drug-price-regulation-needs-urgent-overhaul</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325677/drug-price-regulation-needs-urgent-overhaul</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/e213fa0092e088a14a156ca53154342f_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/e213fa0092e088a14a156ca53154342f_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Youth lose economic confidence]]></title>
-            <description><![CDATA[BANGLADESH has a demographic advantage that many countries would envy. Nearly 50 million people are aged 10–24, accounting for 28 per cent of the population, according to the UN Population Fund’s State of World Population 2026 report, Succeeding Generations: Empowering Young People to Chart the Future. Yet, this large generation is approaching adulthood with a troubling contradiction: its aspirations remain high, but...]]></description>
-            <link>https://www.newagebd.net/post/opinion/325524/youth-lose-economic-confidence</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325524/youth-lose-economic-confidence</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/834e16c4a77d5a6bafc0ac96ff1cc210_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/834e16c4a77d5a6bafc0ac96ff1cc210_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Judiciary faces dyarchy: Masder Hossain]]></title>
-            <description><![CDATA[Masder Hossain, a former Bangladesh Judicial Service Association secretary general and former judicial reform commission member, speaks about 12-point Supreme Court directives on the separation of the judiciary and the present condition of the independence and institutional autonomy of the judiciary with Shahiduzzaman in an interview with New Age...]]></description>
-            <link>https://www.newagebd.net/post/opinion/325525/judiciary-faces-dyarchy-masder-hossain</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325525/judiciary-faces-dyarchy-masder-hossain</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/52648803333dcc39f01208feeb9a4f2a_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/52648803333dcc39f01208feeb9a4f2a_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Govt move further Islamises state, efforts needed to head off harm]]></title>
-            <description><![CDATA[THE government’s order of December 3 for government, semi-government, autonomous and educational institutions to display the Kalima Tayyiba, a core declaration of the Islamic faith, in Arabic in the most prominent position, above all other items on display there in their offices appears to have made many right-wing organisations happy. The order, which also requires the head and branch offices of statutory public authorities and...]]></description>
-            <link>https://www.newagebd.net/post/editorial/325526/govt-move-further-islamises-state-efforts-needed-to-head-off-harm</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325526/govt-move-further-islamises-state-efforts-needed-to-head-off-harm</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/367bea1ab0885b4d0ecbc317b53b6924_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/367bea1ab0885b4d0ecbc317b53b6924_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[BBS must address Barman, Koch exclusion]]></title>
-            <description><![CDATA[THE exclusion of Barman and Koch families in Thakurgaon and Panchagarh from the October 2026 Bureau of Statistics survey on the socioeconomic conditions and poverty of minoritised ethnic communities is concerning, especially as both the communities are officially recognised under the Small Ethnic Groups Cultural Institutions Act 2010. Barman households particularly faced additional certification requirements while...]]></description>
-            <link>https://www.newagebd.net/post/editorial/325527/bbs-must-address-barman-koch-exclusion</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/325527/bbs-must-address-barman-koch-exclusion</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/4952be870df5467c02665efe4e3f262e_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/4952be870df5467c02665efe4e3f262e_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[We are poisoning our mother and nobody is keeping count]]></title>
-            <link>https://www.newagebd.net/post/opinion/325513/we-are-poisoning-our-mother-and-nobody-is-keeping-count</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325513/we-are-poisoning-our-mother-and-nobody-is-keeping-count</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/03fd35ebd89589826d97c5fe5e91c3ca_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/03fd35ebd89589826d97c5fe5e91c3ca_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Let small businesses flourish]]></title>
-            <description><![CDATA[The approval of the Microenterprise (ME) Loan Programme Policy 2026 is a step in the right direction as it could help address the longstanding institutional financing gap for micro and small enterprises. Approved by the Microcredit Regulatory Authority (MRA), the new policy introduces a structured financing framework with category-based lending...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/let-small-businesses-flourish-1796568641</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/let-small-businesses-flourish-1796568641</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:41:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Extending Ganges Water Treaty or letting it lapse?]]></title>
-            <link>https://today.thefinancialexpress.com.bd/editorial/extending-ganges-water-treaty-or-letting-it-lapse-1796568667</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/extending-ganges-water-treaty-or-letting-it-lapse-1796568667</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:41:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Rise of billionaires but what about the hapless billions!]]></title>
-            <description><![CDATA[Both the number and fortunes of billionaires have increased, according to reports. What does it mean to the rest of the world population? To the majority of people across wide swathes, this is no cause for celebration. Poor and even middle class people living not only in least developed and...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/rise-of-billionaires-but-what-about-the-hapless-billions-1796568702</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/rise-of-billionaires-but-what-about-the-hapless-billions-1796568702</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:41:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Reducing NPL on paper is no solution]]></title>
-            <link>https://today.thefinancialexpress.com.bd/editorial/reducing-npl-on-paper-is-no-solution-1796568728</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/reducing-npl-on-paper-is-no-solution-1796568728</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:41:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Awareness can prevent Nipah virus]]></title>
-            <description><![CDATA[Drinking raw date-palm sap on a foggy winter morning is an old Bengali tradition. Many people look forward to winter to enjoy this sweet taste of rural Bengal. However, a little carelessness can turn this pleasure into a source of danger. The risk of Nipah virus infection increases during winter,...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/awareness-can-prevent-nipah-virus-1796568756</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/awareness-can-prevent-nipah-virus-1796568756</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 06 Dec 2026 19:41:24 GMT</pubDate>
         </item>
     </channel>
 </rss>
