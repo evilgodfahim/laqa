@@ -4,10 +4,42 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 02:03:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 08:42:52 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 02:03:06 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 08:42:52 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Banking reform must go beyond mergers]]></title>
+            <description><![CDATA[Bangladesh’s banking sector faces a fundamental institutional challenge: can financial discipline be restored when some scheduled banks appear reluctant to follow their regulator’s directives? Bangladesh Bank issues circulars, regulations and supervisory instructions...]]></description>
+            <link>https://tob.news/banking-reform-must-go-beyond-mergers/</link>
+            <guid isPermaLink="true">https://tob.news/banking-reform-must-go-beyond-mergers/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[M A Matin]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:38:41 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/09/Bangladesh-Bank-1-900x506.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/Bangladesh-Bank-1-900x506.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[US military exercises off Cuba: A message beyond maritime security]]></title>
+            <description><![CDATA[The Caribbean has once again become a theatre of geopolitical tension. Just 90 miles from the...]]></description>
+            <link>https://tob.news/us-military-exercises-off-cuba-a-message-beyond-maritime-security/</link>
+            <guid isPermaLink="true">https://tob.news/us-military-exercises-off-cuba-a-message-beyond-maritime-security/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[TIMES Editorial]]></dc:creator>
+            <pubDate>Fri, 25 Dec 2026 08:38:41 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/Cuba-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Cuba-600x338.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AI world: revolution or doomsday?]]></title>
+            <description><![CDATA[From Dhaka and Seoul to London and Sydney, cyberattacks have exposed bank customers’ data, interrupted public services and disrupted grocery deliveries. Investigators have confirmed the use of...]]></description>
+            <link>https://www.tbsnews.net/features/big-picture/ai-world-revolution-or-doomsday-1642491</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/big-picture/ai-world-revolution-or-doomsday-1642491</guid>
+            <category><![CDATA[The Big Picture]]></category>
+            <pubDate>Fri, 25 Dec 2026 08:38:48 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/whatsapp_image_2026-12-24_at_7.41.32_pm.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/24/whatsapp_image_2026-12-24_at_7.41.32_pm.jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Unlocking potential of non-tax revenue mobilisation]]></title>
             <description><![CDATA[The government's move to introduce a comprehensive policy on management of non-tax revenue (NTR), with a view to maximising revenue mobilisation, is undoubtedly a welcome initiative. At a time when fiscal pressures are mounting and the need for additional resources to finance development and public services is growing, exploring revenue...]]></description>
@@ -4458,33 +4490,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
             <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/01_dining_room_stair_end_-_rrr05680_0.jpg" medium="image"/>
             <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/01_dining_room_stair_end_-_rrr05680_0.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[TU DO: A modern cafe that honours its architectural past]]></title>
-            <link>https://www.tbsnews.net/features/habitat/tu-do-modern-cafe-honours-its-architectural-past-1626226</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/habitat/tu-do-modern-cafe-honours-its-architectural-past-1626226</guid>
-            <category><![CDATA[Habitat]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/03_dining_room_arched_windows_-_rrr05693.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/03_dining_room_arched_windows_-_rrr05693.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ganges Water Sharing Treaty: What happens to Bangladesh and India if they fail to renew the deal?]]></title>
-            <link>https://www.tbsnews.net/features/ganges-treaty-what-happens-bangladesh-and-india-if-they-fail-renew-deal-1626001</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/ganges-treaty-what-happens-bangladesh-and-india-if-they-fail-renew-deal-1626001</guid>
-            <category><![CDATA[Features]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/28/ganges_treaty.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/28/ganges_treaty.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[From unemployment to war zone: The trafficking trap killing young Bangladeshis]]></title>
-            <link>https://www.tbsnews.net/thoughts/unemployment-war-zone-trafficking-trap-killing-young-bangladeshis-1626096</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/unemployment-war-zone-trafficking-trap-killing-young-bangladeshis-1626096</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/bangladeshis_at_russian_battlefield.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/bangladeshis_at_russian_battlefield.jpg"/>
         </item>
     </channel>
 </rss>
