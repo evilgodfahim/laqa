@@ -4,17 +4,35 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 08:42:52 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 16:10:09 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 25 Dec 2026 08:42:52 GMT</pubDate>
+        <pubDate>Fri, 25 Dec 2026 16:10:09 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The air we breathe begins with the city we build]]></title>
+            <description><![CDATA[Dhaka's worsening air pollution is a consequence of how the city is planned, how buildings are developed and how surrounding districts manage industrial growth]]></description>
+            <link>https://www.tbsnews.net/thoughts/air-we-breathe-begins-city-we-build-1642816</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/air-we-breathe-begins-city-we-build-1642816</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Fri, 25 Dec 2026 16:06:20 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/25/mumit_m_tbs.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/25/mumit_m_tbs.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Will AI turn a cyberattack into a global financial pandemic?]]></title>
+            <link>https://www.tbsnews.net/thoughts/will-ai-turn-cyberattack-global-financial-pandemic-1642811</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/will-ai-turn-cyberattack-global-financial-pandemic-1642811</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Fri, 25 Dec 2026 16:06:20 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/25/cyberattack_prevention.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/25/cyberattack_prevention.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Banking reform must go beyond mergers]]></title>
             <description><![CDATA[Bangladesh’s banking sector faces a fundamental institutional challenge: can financial discipline be restored when some scheduled banks appear reluctant to follow their regulator’s directives? Bangladesh Bank issues circulars, regulations and supervisory instructions...]]></description>
             <link>https://tob.news/banking-reform-must-go-beyond-mergers/</link>
             <guid isPermaLink="true">https://tob.news/banking-reform-must-go-beyond-mergers/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[M A Matin]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 08:38:41 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/09/Bangladesh-Bank-1-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/Bangladesh-Bank-1-900x506.jpg"/>
@@ -25,7 +43,6 @@
             <link>https://tob.news/us-military-exercises-off-cuba-a-message-beyond-maritime-security/</link>
             <guid isPermaLink="true">https://tob.news/us-military-exercises-off-cuba-a-message-beyond-maritime-security/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[TIMES Editorial]]></dc:creator>
             <pubDate>Fri, 25 Dec 2026 08:38:41 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/Cuba-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Cuba-600x338.jpg"/>
@@ -4472,24 +4489,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
             <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/portable_projector_speaker_with_leather_loop.png" medium="image"/>
             <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/portable_projector_speaker_with_leather_loop.png"/>
-        </item>
-        <item>
-            <title><![CDATA[How a Moulvibazar trade body became the traders' own court]]></title>
-            <link>https://www.tbsnews.net/features/panorama/how-moulvibazar-trade-body-became-traders-own-court-1626516</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/how-moulvibazar-trade-body-became-traders-own-court-1626516</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/08/lead_2.jpeg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/08/lead_2.jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[TU DO: A modern cafe that honours its architectural past]]></title>
-            <link>https://www.tbsnews.net/features/habitat/tu-do-modern-cafe-honours-its-architectural-past-1626371</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/habitat/tu-do-modern-cafe-honours-its-architectural-past-1626371</guid>
-            <category><![CDATA[Habitat]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:11:21 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/01_dining_room_stair_end_-_rrr05680_0.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/07/01_dining_room_stair_end_-_rrr05680_0.jpg"/>
         </item>
     </channel>
 </rss>
