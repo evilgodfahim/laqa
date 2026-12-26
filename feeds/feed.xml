@@ -4,17 +4,35 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 08:02:10 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 14:43:26 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 08:02:10 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 14:43:26 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Bangladesh in 2026: A year of breathing space, but not yet a breakthrough]]></title>
+            <description><![CDATA[Bangladesh emerged from a turbulent 2026 with political stability, record remittances, easing inflation and a three-year extension before LDC graduation. But weak growth, a troubled banking sector,...]]></description>
+            <link>https://www.tbsnews.net/thoughts/bangladesh-2026-year-breathing-space-not-yet-breakthrough-1643491</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/bangladesh-2026-year-breathing-space-not-yet-breakthrough-1643491</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Sat, 26 Dec 2026 14:39:30 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/26/growth_story_supplement_1.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/26/growth_story_supplement_1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[After COP31, safe water is still a long walk away]]></title>
+            <link>https://www.tbsnews.net/thoughts/after-cop31-safe-water-still-long-walk-away-1643296</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/after-cop31-safe-water-still-long-walk-away-1643296</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Sat, 26 Dec 2026 14:39:34 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/14/cop31_1.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/11/14/cop31_1.jpg"/>
+        </item>
         <item>
             <title><![CDATA[The return of Sheikh Hasina: Why extradition, not a travel permit, is the appropriate legal route]]></title>
             <description><![CDATA[The question of Sheikh Hasina’s return to Bangladesh from India is no longer merely a matter of immigration formalities or holding a valid passport, but a matter of international criminal cooperation, extradition...]]></description>
             <link>https://tob.news/the-return-of-sheikh-hasina-why-extradition-not-a-travel-permit-is-the-appropriate-legal-route/</link>
             <guid isPermaLink="true">https://tob.news/the-return-of-sheikh-hasina-why-extradition-not-a-travel-permit-is-the-appropriate-legal-route/</guid>
             <category><![CDATA[Analysis]]></category>
-            <dc:creator><![CDATA[Barrister Shahedul Azam]]></dc:creator>
             <pubDate>Sat, 26 Dec 2026 02:57:54 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/10/Sheikh-Hasina-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/10/Sheikh-Hasina-900x506.jpg"/>
@@ -4456,24 +4474,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <guid isPermaLink="true">https://dailyasianage.com/news/361036/creating-employment-in--villages-remains-an-unaccomplished-goal</guid>
             <category><![CDATA[Editorial]]></category>
             <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Pressures of Overpopulation and Poverty on Law and Order Plight]]></title>
-            <description><![CDATA[Rapid urbanization and widespread poverty present major challenges]]></description>
-            <link>https://dailyasianage.com/news/361037/the-pressures-of-overpopulation-and-poverty-on-law-and-order-plight</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361037/the-pressures-of-overpopulation-and-poverty-on-law-and-order-plight</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Unrestricted Use of Pesticides: Growing Health Risks]]></title>
-            <description><![CDATA[Osman Gani]]></description>
-            <link>https://dailyasianage.com/news/361035/unrestricted-use-of-pesticides-growing-health-risks</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361035/unrestricted-use-of-pesticides-growing-health-risks</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:49:27 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796754728_8.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796754728_8.jpg"/>
         </item>
     </channel>
 </rss>
