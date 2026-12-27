@@ -4,10 +4,28 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 23:18:21 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 03:30:31 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 26 Dec 2026 23:18:21 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 03:30:31 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[How roadside blood drives help thalassaemia patients get regular transfusions]]></title>
+            <link>https://www.tbsnews.net/features/panorama/how-roadside-blood-drives-help-thalassaemia-patients-get-regular-transfusions</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/how-roadside-blood-drives-help-thalassaemia-patients-get-regular-transfusions</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Sun, 27 Dec 2026 03:26:53 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/26/03_10.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/26/03_10.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Economic democracy is essential for Bangladesh]]></title>
+            <link>https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/economic-democracy-essential-bangladesh-1643426</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Sun, 27 Dec 2026 03:26:53 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/26/water.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/26/water.jpg"/>
+        </item>
         <item>
             <title><![CDATA[New formula for awarding public contracts]]></title>
             <description><![CDATA[The government has rewritten its public procurement rules for the second time in about 15 months. Taking effect today (December 27), the new amendment arrives so soon after the first that it raises an obvious question about whether the earlier revision failed to deliver desired results or was never adequate...]]></description>
@@ -4452,26 +4470,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Tue, 08 Dec 2026 22:48:17 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/Inflation-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Inflation-900x506.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[A lesson in university autonomy]]></title>
-            <description><![CDATA[Recently, the education minister asked the University of Dhaka to postpone its admission test and hold it after the re-evaluation of the HSC examination scripts. But the university did not listen to him and stuck to its decision. As a result, the minister had to go to court. He was a little upset about it, although the court’s verdict ultimately went in favour of the university. Ministers should think carefully before issuing any instructions...]]></description>
-            <link>https://www.newagebd.net/post/opinion/325994/a-lesson-in-university-autonomy</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325994/a-lesson-in-university-autonomy</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/99bb2fe97ee0dd721f7d98be585b81b1_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/99bb2fe97ee0dd721f7d98be585b81b1_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[China cannot resolve all issues of Myanmar]]></title>
-            <description><![CDATA[ON 19 NOVEMBER, the International Court of Justice found by a majority of nine to six that Myanmar committed genocide against the Rohingya during the 2017 clearance operations. It was the first time the world’s highest court had held any state responsible for genocide...]]></description>
-            <link>https://www.newagebd.net/post/opinion/325993/china-cannot-resolve-all-issues-of-myanmar</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/325993/china-cannot-resolve-all-issues-of-myanmar</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/e6c4879e31d137d9e9395a127401f8e0_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/e6c4879e31d137d9e9395a127401f8e0_medium.jpg"/>
         </item>
     </channel>
 </rss>
