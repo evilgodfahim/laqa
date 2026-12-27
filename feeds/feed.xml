@@ -4,17 +4,53 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 10:54:21 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 17:15:43 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 10:54:21 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 17:15:43 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Inflation eases, but why is relief elusive?]]></title>
+            <description><![CDATA[Bangladesh’s inflation rate has fallen below 8 per cent for the first time in 52 months,...]]></description>
+            <link>https://tob.news/inflation-eases-but-why-is-relief-elusive/</link>
+            <guid isPermaLink="true">https://tob.news/inflation-eases-but-why-is-relief-elusive/</guid>
+            <category><![CDATA[Analysis]]></category>
+            <dc:creator><![CDATA[Manik Muntasir]]></dc:creator>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/Inflation-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Inflation-600x338.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[‘She cannot return to Dhaka without the understanding under which she went to Delhi’]]></title>
+            <description><![CDATA[Sheikh Hasina, the ousted prime minister, has repeatedly vowed to return from India, fuelling speculation and tension across Bangladesh. In this episode of Zero Sum Game, Shakhawat Liton speaks...]]></description>
+            <link>https://www.tbsnews.net/features/panorama/she-cannot-return-dhaka-without-understanding-under-which-she-went-delhi-1644696</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/she-cannot-return-dhaka-without-understanding-under-which-she-went-delhi-1644696</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Sun, 27 Dec 2026 17:11:51 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/27/mohiuddin_ahmad.jpg.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/27/mohiuddin_ahmad.jpg.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Babubazar: The fading grandeur of Dhaka’s largest rice market]]></title>
+            <link>https://www.tbsnews.net/features/panorama/babubazar-fading-grandeur-dhakas-largest-rice-market-1644691</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/babubazar-fading-grandeur-dhakas-largest-rice-market-1644691</guid>
+            <category><![CDATA[Panorama]]></category>
+            <pubDate>Sun, 27 Dec 2026 17:11:51 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/27/20261220_rajibdhar_3407_2.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/27/20261220_rajibdhar_3407_2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Incorporating Supply Chain Management into Basic Education: Determining the Ideal Level for Developing Countries]]></title>
+            <link>https://bangladeshpost.net/posts/incorporating-supply-chain-management-into-basic-education-determining-the-ideal-level-for-developing-countries-173697</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/incorporating-supply-chain-management-into-basic-education-determining-the-ideal-level-for-developing-countries-173697</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Sun, 27 Dec 2026 17:15:41 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Bangladesh needs a port investment strategy, not just more terminals]]></title>
             <description><![CDATA[Bangladesh is entering an important phase of port development. Several major projects are either under implementation or at different stages of preparation. Each project promises greater handling capacity, improved efficiency and better...]]></description>
             <link>https://tob.news/bangladesh-needs-a-port-investment-strategy-not-just-more-terminals/</link>
             <guid isPermaLink="true">https://tob.news/bangladesh-needs-a-port-investment-strategy-not-just-more-terminals/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Ahamedul Karim Chowdhury]]></dc:creator>
             <pubDate>Sun, 27 Dec 2026 10:50:15 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/09/Garment-Export-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/Garment-Export-900x506.jpg"/>
@@ -25,7 +61,6 @@
             <link>https://tob.news/the-power-of-ubuntu-building-a-better-nation-begins-in-the-classroom/</link>
             <guid isPermaLink="true">https://tob.news/the-power-of-ubuntu-building-a-better-nation-begins-in-the-classroom/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr Palto Datta]]></dc:creator>
             <pubDate>Sun, 27 Dec 2026 10:25:15 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/ubuntu-600x338.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/ubuntu-600x338.png"/>
@@ -4437,45 +4472,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Wed, 09 Dec 2026 22:57:44 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1796841471_1.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1796841471_1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Is Bangladesh being destabilised because it seeks strategic independence?]]></title>
-            <description><![CDATA[While Bangladesh was still dealing with the aftermath of a deadly terrorist attack on its military and border security personnel, nine suspected Indian drones violated its airspace, prompting defensive countermeasures by the...]]></description>
-            <link>https://tob.news/is-bangladesh-being-destabilised-because-it-seeks-strategic-independence/</link>
-            <guid isPermaLink="true">https://tob.news/is-bangladesh-being-destabilised-because-it-seeks-strategic-independence/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 07:20:54 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/11/bangladesh-india-900x506.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/bangladesh-india-900x506.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[What the Global South can teach the world about people and nature]]></title>
-            <description><![CDATA[Bangladesh has received bad news from the UNDP’s Human Development Report 2026. It has fallen four...]]></description>
-            <link>https://tob.news/what-the-global-south-can-teach-the-world-about-people-and-nature/</link>
-            <guid isPermaLink="true">https://tob.news/what-the-global-south-can-teach-the-world-about-people-and-nature/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 07:20:54 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/12/environment-awareness-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/environment-awareness-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Naza: How two Israeli filmmakers exposed their own country’s machinery of genocide]]></title>
-            <description><![CDATA[The documentary exposes systemic Israeli military killings in Gaza through insider testimonies, while revealing the intimidation of whistleblowers, and the complicity of political institutions]]></description>
-            <link>https://www.tbsnews.net/features/panorama/naza-how-two-israeli-filmmakers-exposed-their-own-countrys-machinery-genocide</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/naza-how-two-israeli-filmmakers-exposed-their-own-countrys-machinery-genocide</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Wed, 09 Dec 2026 07:21:00 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/naza-banner.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/naza-banner.png"/>
-        </item>
-        <item>
-            <title><![CDATA[7 days to freedom: The river they could not hold]]></title>
-            <link>https://www.tbsnews.net/features/panorama/7-days-freedom-river-they-could-not-hold-1627736</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/7-days-freedom-river-they-could-not-hold-1627736</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Wed, 09 Dec 2026 07:21:00 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/libaration_war_1971_location_dohar.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/libaration_war_1971_location_dohar.jpg"/>
         </item>
     </channel>
 </rss>
