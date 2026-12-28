@@ -4,10 +4,32 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 01:54:06 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 09:06:09 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 01:54:06 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 09:06:09 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Our migrant workers deserve a responsible and accountable welfare wing]]></title>
+            <description><![CDATA[“Whenever I go to the embassy, they say they are trying and tell us to have patience.” Bukhari, a migrant from Sylhet in the manpower business in Riyadh, said this in November...]]></description>
+            <link>https://tob.news/our-migrant-workers-deserve-a-responsible-and-accountable-welfare-wing/</link>
+            <guid isPermaLink="true">https://tob.news/our-migrant-workers-deserve-a-responsible-and-accountable-welfare-wing/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Zulker Naeen]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:01:26 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/migrant-worker-900x506.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/migrant-worker-900x506.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Bangladesh’s strict sexual violence laws still fail to deliver justice?]]></title>
+            <description><![CDATA[Whenever there is news of a violent sexual assault taking place, there will be a huge...]]></description>
+            <link>https://tob.news/why-bangladeshs-strict-sexual-violence-laws-still-fail-to-deliver-justice/</link>
+            <guid isPermaLink="true">https://tob.news/why-bangladeshs-strict-sexual-violence-laws-still-fail-to-deliver-justice/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Md Noor Hamza Peash]]></dc:creator>
+            <pubDate>Mon, 28 Dec 2026 09:01:26 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/11/bangladesh-judiciary-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/bangladesh-judiciary-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Foreign Investors Should Not Be Plunged in Bureaucratic Cobwebs]]></title>
             <description><![CDATA[In an increasingly interconnected global economy, capital flows swiftly toward certainty, efficiency,]]></description>
@@ -4450,25 +4472,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202612/d9f8a171b0518f27342384dc3db7cc97_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/d9f8a171b0518f27342384dc3db7cc97_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Poverty reduction calls for strong democratic practice]]></title>
-            <description><![CDATA[Low competition in elections and criminal records of members of parliament are reasons for higher poverty levels in the constituencies concerned, according to a study based on a nationally representative survey of 10,500 households across 500 primary sampling units carried out in 2018 and followed up in 2023 through a survey of 9,055 households. The study also shows that weak social protection and unequal access to basic...]]></description>
-            <link>https://www.newagebd.net/post/editorial/326012/poverty-reduction-calls-for-strong-democratic-practice</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/326012/poverty-reduction-calls-for-strong-democratic-practice</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/ee8ef1909022400ff1c933f3ab37ae70_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/ee8ef1909022400ff1c933f3ab37ae70_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Farewell Netanyahu: the end of the war criminal?]]></title>
-            <link>https://www.newagebd.net/post/opinion/326005/farewell-netanyahu-the-end-of-the-war-criminal</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326005/farewell-netanyahu-the-end-of-the-war-criminal</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/1c01e240a7449abed2b88726e8746c68_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/1c01e240a7449abed2b88726e8746c68_medium.jpg"/>
         </item>
     </channel>
 </rss>
