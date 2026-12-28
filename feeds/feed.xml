@@ -4,17 +4,144 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 09:06:09 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 20:32:25 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 09:06:09 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 20:32:25 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[From broken water plants to a business that keeps the taps flowing]]></title>
+            <description><![CDATA[As conventional water facilities struggle to remain operational, a community enterprise in coastal Bagerhat is testing a business model to fund maintenance, expand distribution and create...]]></description>
+            <link>https://www.tbsnews.net/features/tales-from-the-edge/broken-water-plants-business-keeps-taps-flowing-1645511</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/tales-from-the-edge/broken-water-plants-business-keeps-taps-flowing-1645511</guid>
+            <category><![CDATA[Tales from the Edge]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:28:20 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/28/shk_17.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/28/shk_17.png"/>
+        </item>
+        <item>
+            <title><![CDATA[In Rohingya camps, the future of cooking may be written in sunlight]]></title>
+            <link>https://www.tbsnews.net/features/tales-from-the-edge/rohingya-camps-future-cooking-may-be-written-sunlight-1645346</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/tales-from-the-edge/rohingya-camps-future-cooking-may-be-written-sunlight-1645346</guid>
+            <category><![CDATA[Tales from the Edge]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:28:20 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/28/cox_19_0.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/28/cox_19_0.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rational use of pesticides]]></title>
+            <description><![CDATA[Fertiliser and pesticides are essential agricultural inputs farmers need to raise soil fertility and protect crops from pest attacks. But both these inputs are either organic or chemical. Organic manure and pesticide are harmless but chemical fertilisers are not. Then there is the question of how much chemical varieties of...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/rational-use-of-pesticides-1798471321</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/rational-use-of-pesticides-1798471321</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Prudent policy needed for financing sick RMG units]]></title>
+            <description><![CDATA[Bangladesh's garment industry is facing a challenge that goes beyond declining orders, rising production costs or weakening competitiveness. A growing number of factories have either shut down or are operating below capacity, putting jobs, export earnings and the country's industrial ecosystem at risk. Reviving these distressed units is therefore not...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/prudent-policy-needed-for-financing-sick-rmg-units-1798471408</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/prudent-policy-needed-for-financing-sick-rmg-units-1798471408</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Keeping poison off  the dinner table]]></title>
+            <link>https://today.thefinancialexpress.com.bd/editorial/keeping-poison-off-the-dinner-table-1798471453</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/keeping-poison-off-the-dinner-table-1798471453</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Fireworks ban must protect animals]]></title>
+            <description><![CDATA[The Chittagong University students calling for a ban on fireworks and sky lanterns deserve applause for speaking up for animals who cannot defend themselves.For birds, New Year's Eve can be a nightmare. Sudden explosions and blinding flashes can send them fleeing their roosts in panic, causing them to collide with...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/fireworks-ban-must-protect-animals-1798471478</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/fireworks-ban-must-protect-animals-1798471478</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Do farmers have a place in AI revolution?]]></title>
+            <description><![CDATA[Artificial Intelligence (AI) is supposed to make farming easier. It promises to find crop diseases, check soil health, predict prices and help farmers get loans. But sometimes, I wonder whether AI is actually reaching the farmers who need it, or simply becoming another technology that only a few can use.Across...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/do-farmers-have-a-place-in-ai-revolution-1798471493</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/do-farmers-have-a-place-in-ai-revolution-1798471493</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reform in motion, recovery still distant]]></title>
+            <description><![CDATA[For an ordinary depositor, the purpose of a bank is simple: to keep money safe and make it available when needed. For an entrepreneur, a bank is a partner in running and expanding a business. In 2026, many people of the country found these basic expectations difficult to fulfil. Policy...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/reform-in-motion-recovery-still-distant-1798471124</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/reform-in-motion-recovery-still-distant-1798471124</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The multipolar dynamics emerging from the latest G20 meeting]]></title>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/the-multipolar-dynamics-emerging-from-the-latest-g20-meeting-1798471265</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/the-multipolar-dynamics-emerging-from-the-latest-g20-meeting-1798471265</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:31:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[SAARC Can Work on Feasibility of Common Currency in South Asia]]></title>
+            <description><![CDATA[As global supply chains shift and major economies grapple with currency volatility,]]></description>
+            <link>https://dailyasianage.com/news/361545/saarc-can-work-on-feasibility-of-common-currency-in-south-asia</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361545/saarc-can-work-on-feasibility-of-common-currency-in-south-asia</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:32:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Myanmar Is Still to Take  Stock of ICJ Verdict on Rohingya Repatriation]]></title>
+            <description><![CDATA[More than a month after the International Court of Justice delivered its]]></description>
+            <link>https://dailyasianage.com/news/361544/myanmar-is-still-to-take--stock-of-icj-verdict-on-rohingya-repatriation</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361544/myanmar-is-still-to-take--stock-of-icj-verdict-on-rohingya-repatriation</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:32:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sweden and Finland Retrieve Printed Books in Classrooms: Virtual Stuff Does Not Suffice to Educate Pupils]]></title>
+            <description><![CDATA[For more than a decade, Nordic countries stood]]></description>
+            <link>https://dailyasianage.com/news/361542/sweden-and-finland-retrieve-printed-books-in-classrooms-virtual-stuff-does-not-suffice-to-educate-pupils</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361542/sweden-and-finland-retrieve-printed-books-in-classrooms-virtual-stuff-does-not-suffice-to-educate-pupils</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:32:06 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1798478900_8.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1798478900_8.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cyber Security Gaps: A Growing Threat to Bangladesh’s Financial Stability]]></title>
+            <description><![CDATA[Amir Mohammed Khosru]]></description>
+            <link>https://dailyasianage.com/news/361543/cyber-security-gaps-a-growing-threat-to-bangladeshs-financial-stability</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361543/cyber-security-gaps-a-growing-threat-to-bangladeshs-financial-stability</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:32:06 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1798478957_5.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1798478957_5.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Investment in Education: The Foundation of Economic Transformation]]></title>
+            <description><![CDATA[Dr. Ayub Nabi Khans]]></description>
+            <link>https://dailyasianage.com/news/361541/investment-in-education-the-foundation-of-economic-transformation</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361541/investment-in-education-the-foundation-of-economic-transformation</guid>
+            <category><![CDATA[OP-ED]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:32:14 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1798478789_2.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1798478789_2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Fake Medicines and Adulterated Food: What Is Bangladesh Heading For?]]></title>
+            <link>https://dailyasianage.com/news/361540/fake-medicines-and-adulterated-food-what-is-bangladesh-heading-for</link>
+            <guid isPermaLink="true">https://dailyasianage.com/news/361540/fake-medicines-and-adulterated-food-what-is-bangladesh-heading-for</guid>
+            <category><![CDATA[OP-ED]]></category>
+            <pubDate>Mon, 28 Dec 2026 20:32:14 GMT</pubDate>
+            <media:content url="https://dailyasianage.com/library/small_1798478642_0.jpg" medium="image"/>
+            <media:thumbnail url="https://dailyasianage.com/library/small_1798478642_0.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Our migrant workers deserve a responsible and accountable welfare wing]]></title>
             <description><![CDATA[“Whenever I go to the embassy, they say they are trying and tell us to have patience.” Bukhari, a migrant from Sylhet in the manpower business in Riyadh, said this in November...]]></description>
             <link>https://tob.news/our-migrant-workers-deserve-a-responsible-and-accountable-welfare-wing/</link>
             <guid isPermaLink="true">https://tob.news/our-migrant-workers-deserve-a-responsible-and-accountable-welfare-wing/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Zulker Naeen]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 09:01:26 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/migrant-worker-900x506.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/migrant-worker-900x506.png"/>
@@ -25,7 +152,6 @@
             <link>https://tob.news/why-bangladeshs-strict-sexual-violence-laws-still-fail-to-deliver-justice/</link>
             <guid isPermaLink="true">https://tob.news/why-bangladeshs-strict-sexual-violence-laws-still-fail-to-deliver-justice/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Md Noor Hamza Peash]]></dc:creator>
             <pubDate>Mon, 28 Dec 2026 09:01:26 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/11/bangladesh-judiciary-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/bangladesh-judiciary-600x338.jpg"/>
@@ -4327,151 +4453,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Fri, 11 Dec 2026 04:13:17 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1796927520_5.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1796927520_5.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Humanity’s Unfinished Quest for Dignity, Justice and Freedom (Concluding Part)]]></title>
-            <description><![CDATA[Enamul Haque]]></description>
-            <link>https://dailyasianage.com/news/361081/humanitys-unfinished-quest-for-dignity-justice-and-freedom-concluding-part</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361081/humanitys-unfinished-quest-for-dignity-justice-and-freedom-concluding-part</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Fri, 11 Dec 2026 04:13:17 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796927466_3.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796927466_3.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Looking for Zakaria, Reaz & Noorul for Halal export]]></title>
-            <description><![CDATA[With LDC graduation approaching in 2029, aspirations for a trillion-dollar economy by 2034, and the creation of ten million jobs, Bangladesh must translate international cooperation into productive investment, export diversification and quality...]]></description>
-            <link>https://tob.news/looking-for-zakaria-reaz-noorul-for-halal-export/</link>
-            <guid isPermaLink="true">https://tob.news/looking-for-zakaria-reaz-noorul-for-halal-export/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Thu, 10 Dec 2026 10:54:14 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/12/halal-900x506.png" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/halal-900x506.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s human rights situation: Are the most vulnerable protected?]]></title>
-            <description><![CDATA[Whilst public discourse on human rights tends to centre on civil and political rights – such...]]></description>
-            <link>https://tob.news/bangladeshs-human-rights-situation-are-the-most-vulnerable-protected/</link>
-            <guid isPermaLink="true">https://tob.news/bangladeshs-human-rights-situation-are-the-most-vulnerable-protected/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Thu, 10 Dec 2026 10:49:14 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/12/human-rights-day-600x338.png" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/human-rights-day-600x338.png"/>
-        </item>
-        <item>
-            <title><![CDATA[When electricity first lit up Dhaka]]></title>
-            <description><![CDATA[From the first electric street lamps in 1901 to today's power grid, Dhaka's electricity infrastructure has undergone more than a century of change]]></description>
-            <link>https://www.tbsnews.net/features/panorama/when-electricity-first-lit-dhaka-1628676</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/when-electricity-first-lit-dhaka-1628676</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Thu, 10 Dec 2026 10:59:19 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/1904_ball_room.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/1904_ball_room.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The world calls it Aqua Splash. We love it as Firoza]]></title>
-            <link>https://www.tbsnews.net/features/mode/world-calls-it-aqua-splash-we-love-it-firoza-1629156</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/mode/world-calls-it-aqua-splash-we-love-it-firoza-1629156</guid>
-            <category><![CDATA[Mode]]></category>
-            <pubDate>Thu, 10 Dec 2026 10:59:19 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/untitled_design_5.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/untitled_design_5.png"/>
-        </item>
-        <item>
-            <title><![CDATA[The reputation paradox in public relations]]></title>
-            <description><![CDATA[When a company receives favourable media coverage, the achievement belongs to the organisation. When negative publicity emerges, the public relations department is often the first to face uncomfortable questions. Why was the...]]></description>
-            <link>https://tob.news/the-reputation-paradox-in-public-relations/</link>
-            <guid isPermaLink="true">https://tob.news/the-reputation-paradox-in-public-relations/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:56:27 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/11/Sultan-Uddin-portrait-900x506.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Sultan-Uddin-portrait-900x506.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[6 days to freedom: The American fleet that sailed for Yahya]]></title>
-            <link>https://www.tbsnews.net/features/panorama/6-days-freedom-american-fleet-sailed-yahya-1628681</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/6-days-freedom-american-fleet-sailed-yahya-1628681</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:56:31 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/uss_enterprise_0.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/10/uss_enterprise_0.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Are human rights only words on paper?]]></title>
-            <link>https://www.tbsnews.net/thoughts/are-human-rights-only-words-paper-1628331</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/are-human-rights-only-words-paper-1628331</guid>
-            <category><![CDATA[Thoughts]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:56:31 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/gaza.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/gaza.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Begum Rokeya Day: How a Bengali woman's 1905 sci-fi story reached Unesco and Target]]></title>
-            <link>https://www.tbsnews.net/features/begum-rokeya-day-how-bengali-womans-1905-sci-fi-story-reached-unesco-and-target-1628196</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/begum-rokeya-day-how-bengali-womans-1905-sci-fi-story-reached-unesco-and-target-1628196</guid>
-            <category><![CDATA[Features]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:56:31 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/33f785df-6b00-476f-8871-41ff114b18fb.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/09/33f785df-6b00-476f-8871-41ff114b18fb.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Institutional apathy towards gender violence deplorable]]></title>
-            <description><![CDATA[THE failure to prevent gender-based violence and harassment in and around educational institutions and to enforce the relevant laws, policies and court directives to address such violence amounts to a grave negligence of duty. A Campaign for Popular Education study says that gender-based violence in and around educational institutions is widespread, occurring not only in classrooms and school premises but also along commuting...]]></description>
-            <link>https://www.newagebd.net/post/editorial/326170/institutional-apathy-towards-gender-violence-deplorable</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/326170/institutional-apathy-towards-gender-violence-deplorable</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/ada2e6b3e41d6cc6216bc7f79800552f_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/ada2e6b3e41d6cc6216bc7f79800552f_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[What the July uprising headshot cases reveal]]></title>
-            <link>https://www.newagebd.net/post/opinion/326158/what-the-july-uprising-headshot-cases-reveal</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326158/what-the-july-uprising-headshot-cases-reveal</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/d6b38f2cec6ef406c358ce22b18119f7_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/d6b38f2cec6ef406c358ce22b18119f7_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Let indigenous women live in safety]]></title>
-            <description><![CDATA[VIOLENCE against women, whether perpetrated by family, society or the state, is not an isolated occurrence. Such violence and abuse against women are rooted in the entrenched patriarchal and hegemonic attitudes in society, unequal power relations between women and men, and the long-standing, brutal practice of a culture of impunity. Every year, the 16 Days of Activism against Gender-Based Violence, an international campaign...]]></description>
-            <link>https://www.newagebd.net/post/opinion/326159/let-indigenous-women-live-in-safety</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326159/let-indigenous-women-live-in-safety</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/ec9f61646f92fcbfb44877c8631d384b_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/ec9f61646f92fcbfb44877c8631d384b_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Land dispossession of women in rural Bangladesh]]></title>
-            <description><![CDATA[FOR thirty years, Sakhina Khatun has lived on a char — an alluvial land in Galachipa, Patuakhali, on the southern coast of Bangladesh. She raised her children there, farmed the land and rebuilt her house nearly every time it was washed away by a flood. Speaking at a national seminar in Dhaka on August 26, her voice choked as she recounted her story of denial and deprivation — a human-made disaster inflicted upon her through...]]></description>
-            <link>https://www.newagebd.net/post/opinion/326160/land-dispossession-of-women-in-rural-bangladesh</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326160/land-dispossession-of-women-in-rural-bangladesh</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/fe6a01d45cf81612ff261d9145bb02de_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/fe6a01d45cf81612ff261d9145bb02de_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Rights by birth, poverty by design]]></title>
-            <description><![CDATA[BEFORE traffic stirs in old Dhaka, a Dalit sanitation worker lowers himself barehanded into a choked municipal drain. In Rajshahi, an elderly Santal widow waits on a land office veranda, clutching worn deeds whilst clerks turn a blind eye. On a Kurigram char, a young woman on crutches watches her bus depart because there is no ramp and no patience...]]></description>
-            <link>https://www.newagebd.net/post/opinion/326163/rights-by-birth-poverty-by-design</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326163/rights-by-birth-poverty-by-design</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/bce3cc6512d01abddaa459741d97333b_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/bce3cc6512d01abddaa459741d97333b_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Measles outbreak exposes gaps in prevention, treatment]]></title>
-            <description><![CDATA[THE measles outbreak, rooted in gaps in routine vaccination, continues unabated, with eight more deaths reported on December 6 and more than 300,000 suspected and confirmed cases recorded since March 15. In response, the government launched an emergency measles-rubella vaccination campaign in April, targeting children aged between six months and five years, after an initial emergency drive in 30 high-risk upazilas...]]></description>
-            <link>https://www.newagebd.net/post/editorial/326013/measles-outbreak-exposes-gaps-in-prevention-treatment</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/326013/measles-outbreak-exposes-gaps-in-prevention-treatment</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/d9f8a171b0518f27342384dc3db7cc97_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/d9f8a171b0518f27342384dc3db7cc97_medium.jpg"/>
         </item>
     </channel>
 </rss>
