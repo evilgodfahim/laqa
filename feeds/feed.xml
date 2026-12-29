@@ -4,10 +4,61 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 03:26:21 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 11:55:00 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 29 Dec 2026 03:26:21 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 11:55:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The ‘hoax’ in horoscope]]></title>
+            <description><![CDATA[The year is almost over. If one looks back to 2026 and wants to define the year gone by with one word, then ‘fraught’ comes to mind. What a year we passed...]]></description>
+            <link>https://tob.news/the-hoax-in-horoscope/</link>
+            <guid isPermaLink="true">https://tob.news/the-hoax-in-horoscope/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Towheed Feroze]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 11:23:54 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/horoscope-900x506.png" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/horoscope-900x506.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Who owns the carbon in a mangrove?]]></title>
+            <description><![CDATA[Conservation is typically evaluated by the number of hectares reforested and the amount of carbon sequestered....]]></description>
+            <link>https://tob.news/who-owns-the-carbon-in-a-mangrove/</link>
+            <guid isPermaLink="true">https://tob.news/who-owns-the-carbon-in-a-mangrove/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Dr Md Habibur Rahman]]></dc:creator>
+            <pubDate>Tue, 29 Dec 2026 11:01:54 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/06/mangrove-forest-2.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/06/mangrove-forest-2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Unfurnished mind: Why the spaces we leave empty matter]]></title>
+            <description><![CDATA[From unobstructed living areas to thoughtfully understated interiors, intentionally leaving certain spaces unoccupied can enhance the functionality, visual balance and emotional comfort of a home]]></description>
+            <link>https://www.tbsnews.net/features/habitat/unfurnished-mind-why-spaces-we-leave-empty-matter-1645646</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/habitat/unfurnished-mind-why-spaces-we-leave-empty-matter-1645646</guid>
+            <category><![CDATA[Habitat]]></category>
+            <pubDate>Tue, 29 Dec 2026 11:51:00 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/28/natural_light_and_the_interplay_of_architectural_elements_shape_the_experience_of_the_interior.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/28/natural_light_and_the_interplay_of_architectural_elements_shape_the_experience_of_the_interior.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The unfinished revolution of the Bengali mind]]></title>
+            <description><![CDATA[Bangladesh has proven it can survive, adapt and outwork almost anyone. Its next revolution must turn that restless ingenuity from beating the system to inventing the future]]></description>
+            <link>https://www.tbsnews.net/thoughts/unfinished-revolution-bengali-mind-1646101</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/unfinished-revolution-bengali-mind-1646101</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Tue, 29 Dec 2026 11:51:05 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/29/illustration-of-entrepreneur-and-finance-_0.png" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/29/illustration-of-entrepreneur-and-finance-_0.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Bangladesh must put healthcare continuity at the heart of climate resilience]]></title>
+            <link>https://www.tbsnews.net/thoughts/why-bangladesh-must-put-healthcare-continuity-heart-climate-resilience-1646116</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/why-bangladesh-must-put-healthcare-continuity-heart-climate-resilience-1646116</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Tue, 29 Dec 2026 11:51:05 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/29/osmani-medical.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/29/osmani-medical.jpg"/>
+        </item>
         <item>
             <title><![CDATA[From broken water plants to a business that keeps the taps flowing]]></title>
             <description><![CDATA[As conventional water facilities struggle to remain operational, a community enterprise in coastal Bagerhat is testing a business model to fund maintenance, expand distribution and create...]]></description>
@@ -4407,52 +4458,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/from-demographic-potential-to-productive-workforce-1796913463</guid>
             <category><![CDATA[Views & Opinion]]></category>
             <pubDate>Fri, 11 Dec 2026 04:13:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Basic Life Skills Are Equally Vital for Both Genders]]></title>
-            <description><![CDATA[Jamal Uddin SarkerAcross modern households, shared apartments,]]></description>
-            <link>https://dailyasianage.com/news/361083/basic-life-skills-are-equally-vital-for-both-genders</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361083/basic-life-skills-are-equally-vital-for-both-genders</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 04:13:12 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796927575_7.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796927575_7.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Regulations Needed  to Curb Private Cars in Cities]]></title>
-            <description><![CDATA[Traffic congestion has become one of the defining headaches of modern urban]]></description>
-            <link>https://dailyasianage.com/news/361086/regulations-needed--to-curb-private-cars-in-cities</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361086/regulations-needed--to-curb-private-cars-in-cities</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 04:13:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Bangladesh’s Youths Need a Fruit-First Revolution]]></title>
-            <description><![CDATA[Walk past any high school or university campus in Dhaka, Chattogram, or]]></description>
-            <link>https://dailyasianage.com/news/361085/bangladeshs-youths-need-a-fruit-first-revolution</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361085/bangladeshs-youths-need-a-fruit-first-revolution</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 04:13:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Degenerated Mob Culture: A Symptom of Civilizational Collapse]]></title>
-            <description><![CDATA[Md. Nazmul Huda Masud]]></description>
-            <link>https://dailyasianage.com/news/361084/degenerated-mob-culture-a-symptom-of-civilizational-collapse</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361084/degenerated-mob-culture-a-symptom-of-civilizational-collapse</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 04:13:12 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796927620_4.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796927620_4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Beyond Slogans: Justice Must Reach Every Woman and Girl]]></title>
-            <description><![CDATA[Sanjida Ahmed]]></description>
-            <link>https://dailyasianage.com/news/361082/beyond-slogans-justice-must-reach-every-woman-and-girl</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361082/beyond-slogans-justice-must-reach-every-woman-and-girl</guid>
-            <category><![CDATA[OP-ED]]></category>
-            <pubDate>Fri, 11 Dec 2026 04:13:17 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1796927520_5.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1796927520_5.jpg"/>
         </item>
     </channel>
 </rss>
