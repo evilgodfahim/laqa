@@ -4,10 +4,32 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 01:05:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 07:47:32 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 01:05:00 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 07:47:32 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Commemorating Begum Khaleda Zia: An environmental legacy extending beyond politics]]></title>
+            <description><![CDATA[On the first anniversary of Begum Khaleda Zia’s passing, national reflection often centres on her political journey, leadership, and developmental contributions. However, an equally significant aspect of her legacy is her influence...]]></description>
+            <link>https://tob.news/commemorating-begum-khaleda-zia-an-environmental-legacy-extending-beyond-politics/</link>
+            <guid isPermaLink="true">https://tob.news/commemorating-begum-khaleda-zia-an-environmental-legacy-extending-beyond-politics/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Professor Dr. Md. Nazrul Islam]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 07:43:33 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2025/12/khaleda-4.webp" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2025/12/khaleda-4.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Khaleda Zia: Departure of a leader and endurance of a legacy]]></title>
+            <description><![CDATA[The history of a nation is shaped by individuals whose courage, convictions, political wisdom, and decisions...]]></description>
+            <link>https://tob.news/khaleda-zia-departure-of-a-leader-and-endurance-of-a-legacy/</link>
+            <guid isPermaLink="true">https://tob.news/khaleda-zia-departure-of-a-leader-and-endurance-of-a-legacy/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Professor Dr. Mohammad Siddiqur Rahman Khan]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 07:43:33 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/01/Khaleda-Zia-4.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/01/Khaleda-Zia-4.jpg"/>
+        </item>
         <item>
             <title><![CDATA[SRB must not become ‘Old Wine in a New Bottle’]]></title>
             <link>https://bangladeshpost.net/posts/srb-must-not-become-old-wine-in-a-new-bottle-173293</link>
@@ -4438,23 +4460,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/degrees-without-destinations-1797000991</guid>
             <category><![CDATA[Editorial]]></category>
             <pubDate>Fri, 11 Dec 2026 21:36:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Powering possibility: the energy behind Bangladesh's next chapter]]></title>
-            <link>https://today.thefinancialexpress.com.bd/views-opinion/powering-possibility-the-energy-behind-bangladeshs-next-chapter-1797000837</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/powering-possibility-the-energy-behind-bangladeshs-next-chapter-1797000837</guid>
-            <category><![CDATA[Views & Opinion]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:48 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Low Profits, High Operational Costs Heavily Impact Private Sector]]></title>
-            <description><![CDATA[Arpita Nowrin Mou]]></description>
-            <link>https://dailyasianage.com/news/361096/low-profits-high-operational-costs-heavily-impact-private-sector</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361096/low-profits-high-operational-costs-heavily-impact-private-sector</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:55 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1797011640_0.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1797011640_0.jpg"/>
         </item>
     </channel>
 </rss>
