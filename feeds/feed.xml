@@ -4,17 +4,38 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 07:47:32 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 15:44:15 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 30 Dec 2026 07:47:32 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 15:44:15 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[A long chronicle of struggle, courage, patriotism, and democracy]]></title>
+            <description><![CDATA[In the political history of Bangladesh, the lives of certain individuals are not records of personal achievement or state power; they become an inseparable part of a nation’s struggle, aspirations, self-respect, and...]]></description>
+            <link>https://tob.news/a-long-chronicle-of-struggle-courage-patriotism-and-democracy/</link>
+            <guid isPermaLink="true">https://tob.news/a-long-chronicle-of-struggle-courage-patriotism-and-democracy/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Dr Md Shariful Islam Dulu]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 15:40:14 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2025/12/Khaleda-Zia-5.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2025/12/Khaleda-Zia-5.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Begum Khaleda Zia: An unforgettable chapter in the history of democracy and national dignity]]></title>
+            <description><![CDATA[History progresses from one generation to the next through people’s experiences, actions and values. It is...]]></description>
+            <link>https://tob.news/begum-khaleda-zia-an-unforgettable-chapter-in-the-history-of-democracy-and-national-dignity/</link>
+            <guid isPermaLink="true">https://tob.news/begum-khaleda-zia-an-unforgettable-chapter-in-the-history-of-democracy-and-national-dignity/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Dr Abdullah Al Mamun]]></dc:creator>
+            <pubDate>Wed, 30 Dec 2026 15:40:14 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/01/Khaleda-Zia-4.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/01/Khaleda-Zia-4.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Commemorating Begum Khaleda Zia: An environmental legacy extending beyond politics]]></title>
             <description><![CDATA[On the first anniversary of Begum Khaleda Zia’s passing, national reflection often centres on her political journey, leadership, and developmental contributions. However, an equally significant aspect of her legacy is her influence...]]></description>
             <link>https://tob.news/commemorating-begum-khaleda-zia-an-environmental-legacy-extending-beyond-politics/</link>
             <guid isPermaLink="true">https://tob.news/commemorating-begum-khaleda-zia-an-environmental-legacy-extending-beyond-politics/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Professor Dr. Md. Nazrul Islam]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 07:43:33 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2025/12/khaleda-4.webp" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2025/12/khaleda-4.webp"/>
@@ -25,7 +46,6 @@
             <link>https://tob.news/khaleda-zia-departure-of-a-leader-and-endurance-of-a-legacy/</link>
             <guid isPermaLink="true">https://tob.news/khaleda-zia-departure-of-a-leader-and-endurance-of-a-legacy/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Professor Dr. Mohammad Siddiqur Rahman Khan]]></dc:creator>
             <pubDate>Wed, 30 Dec 2026 07:43:33 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/01/Khaleda-Zia-4.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/01/Khaleda-Zia-4.jpg"/>
@@ -4443,21 +4463,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <title><![CDATA[Distortion and interpretation of history]]></title>
             <link>https://today.thefinancialexpress.com.bd/editorial/distortion-and-interpretation-of-history-1797000937</link>
             <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/distortion-and-interpretation-of-history-1797000937</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Online harassment of women must stop]]></title>
-            <link>https://today.thefinancialexpress.com.bd/editorial/online-harassment-of-women-must-stop-1797000962</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/online-harassment-of-women-must-stop-1797000962</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Degrees without destinations]]></title>
-            <description><![CDATA[We grow up hearing that a university degree is the ticket to a better life. But for many young people in Bangladesh, graduation day isn't the finish line. It's the start of a long, uncertain wait. More students are earning degrees than ever, yet landing a decent job has become...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/degrees-without-destinations-1797000991</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/degrees-without-destinations-1797000991</guid>
             <category><![CDATA[Editorial]]></category>
             <pubDate>Fri, 11 Dec 2026 21:36:45 GMT</pubDate>
         </item>
