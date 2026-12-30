@@ -4,10 +4,33 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 19:27:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 01:05:00 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 29 Dec 2026 19:27:55 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 01:05:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[SRB must not become ‘Old Wine in a New Bottle’]]></title>
+            <link>https://bangladeshpost.net/posts/srb-must-not-become-old-wine-in-a-new-bottle-173293</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/srb-must-not-become-old-wine-in-a-new-bottle-173293</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Wed, 30 Dec 2026 01:04:55 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI skills are no longer optional for Bangladesh’s youth]]></title>
+            <link>https://bangladeshpost.net/posts/ai-skills-are-no-longer-optional-for-bangladesh-s-youth-174285</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/ai-skills-are-no-longer-optional-for-bangladesh-s-youth-174285</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Wed, 30 Dec 2026 01:04:57 GMT</pubDate>
+            <media:content url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6aca39a9b5296.jpeg" medium="image"/>
+            <media:thumbnail url="https://bangladeshpost.net/webroot/uploads/featureimage/2026-10/6aca39a9b5296.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Houthis are testing the limits of Saudi restraint]]></title>
+            <link>https://bangladeshpost.net/posts/the-houthis-are-testing-the-limits-of-saudi-restraint-173294</link>
+            <guid isPermaLink="true">https://bangladeshpost.net/posts/the-houthis-are-testing-the-limits-of-saudi-restraint-173294</guid>
+            <category><![CDATA[Opinion]]></category>
+            <pubDate>Wed, 30 Dec 2026 01:04:57 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[From the banks of the Padma, Kartikpur's clay craft travels the world]]></title>
             <description><![CDATA[For generations, the Pal artisans of Kartikpur in Shariatpur have shaped clay into intricate decorative pieces that now find their way to Europe, America and beyond. Yet, the artisans, dependent on...]]></description>
@@ -4432,32 +4455,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Fri, 11 Dec 2026 21:36:55 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1797011640_0.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1797011640_0.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Youths for Equality to Recognize Journalism That Promotes Positive Gender Narratives]]></title>
-            <description><![CDATA[A report can change people's perceptions, a story can raise questions about]]></description>
-            <link>https://dailyasianage.com/news/361097/youths-for-equality-to-recognize-journalism-that-promotes-positive-gender-narratives</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361097/youths-for-equality-to-recognize-journalism-that-promotes-positive-gender-narratives</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:55 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1797011759_5.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1797011759_5.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Government Expenses  Should Be Transparently Disclosed to People]]></title>
-            <description><![CDATA[As Bangladesh manages an expanding national budget alongside mounting external debt and]]></description>
-            <link>https://dailyasianage.com/news/361098/government-expenses--should-be-transparently-disclosed-to-people</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361098/government-expenses--should-be-transparently-disclosed-to-people</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The Appeal of Printed Newspapers Can't Be Curtailed]]></title>
-            <description><![CDATA[Even as smartphones deliver breaking alerts by the]]></description>
-            <link>https://dailyasianage.com/news/361099/the-appeal-of-printed-newspapers-cant-be-curtailed</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361099/the-appeal-of-printed-newspapers-cant-be-curtailed</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:36:55 GMT</pubDate>
         </item>
     </channel>
 </rss>
