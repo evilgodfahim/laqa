@@ -4,17 +4,44 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 10:02:49 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 17:47:22 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 10:02:49 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 17:47:22 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Avano: All dressed up, but where's the dinner?]]></title>
+            <description><![CDATA[Avano makes a strong first impression with its striking interiors, but the food is less consistent. Of the five dishes we tried, the deep-fried battered prawns stood out, while the rest offered...]]></description>
+            <link>https://www.tbsnews.net/features/food/avano-all-dressed-wheres-dinner-1648331</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/food/avano-all-dressed-wheres-dinner-1648331</guid>
+            <category><![CDATA[Food]]></category>
+            <pubDate>Thu, 31 Dec 2026 17:42:25 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/31/844892132_122125828503335556_7056552341877062154_n.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/31/844892132_122125828503335556_7056552341877062154_n.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Beyond beaches and mountains: Discovering rural Bangladesh]]></title>
+            <link>https://www.tbsnews.net/features/explorer/beyond-beaches-and-mountains-discovering-rural-bangladesh-1648271</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/explorer/beyond-beaches-and-mountains-discovering-rural-bangladesh-1648271</guid>
+            <category><![CDATA[Explorer]]></category>
+            <pubDate>Thu, 31 Dec 2026 17:42:25 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/31/whatsapp_image_2026-12-16_at_12.25.51_pm_4.jpeg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/31/whatsapp_image_2026-12-16_at_12.25.51_pm_4.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Five cars to look forward to in 2027]]></title>
+            <link>https://www.tbsnews.net/features/wheels/five-cars-look-forward-2027-1648491</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/features/wheels/five-cars-look-forward-2027-1648491</guid>
+            <category><![CDATA[Wheels]]></category>
+            <pubDate>Thu, 31 Dec 2026 17:42:25 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/31/2027-toyota-gr-gt-front-static.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/31/2027-toyota-gr-gt-front-static.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Trade organisation rule 2026 is very stringent]]></title>
             <description><![CDATA[Trade bodies such as the Federation of Chambers of Commerce & Industries, Chambers and associations are regulated under the Trade Organisations Act, 2022 and the Trade Organisations Rules, 2026 – issued by...]]></description>
             <link>https://tob.news/trade-organisation-rule-2026-is-very-stringent/</link>
             <guid isPermaLink="true">https://tob.news/trade-organisation-rule-2026-is-very-stringent/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[M S Siddiqui]]></dc:creator>
             <pubDate>Thu, 31 Dec 2026 09:58:43 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/11/Foreign-Currency-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Foreign-Currency-900x506.jpg"/>
@@ -25,7 +52,6 @@
             <link>https://tob.news/begum-khaleda-zias-liberal-position-and-the-progress-of-bangladesh/</link>
             <guid isPermaLink="true">https://tob.news/begum-khaleda-zias-liberal-position-and-the-progress-of-bangladesh/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Mohammad Faisal Akber]]></dc:creator>
             <pubDate>Thu, 31 Dec 2026 09:58:43 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/Khaleda-Zia-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Khaleda-Zia-600x338.jpg"/>
@@ -4432,35 +4458,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Fri, 11 Dec 2026 13:34:45 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/09/Cyber-law-900x506.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/Cyber-law-900x506.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Social media: Turning digital power into national prosperity]]></title>
-            <description><![CDATA[Technology has undergone major changes with far-reaching implications for human society. Beyond supporting social interaction, social...]]></description>
-            <link>https://tob.news/social-media-turning-digital-power-into-national-prosperity/</link>
-            <guid isPermaLink="true">https://tob.news/social-media-turning-digital-power-into-national-prosperity/</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Fri, 11 Dec 2026 13:34:45 GMT</pubDate>
-            <media:content url="https://tob.news/wp-content/uploads/2026/09/social-media-600x338.jpg" medium="image"/>
-            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/09/social-media-600x338.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[A government-run centre near Dhaka airport offers cheap stays for expats]]></title>
-            <description><![CDATA[The government-run Wage Earners Centre in Khilkhet serves expatriates stranded by flight delays, offering accommodation for just Tk300 per night]]></description>
-            <link>https://www.tbsnews.net/features/panorama/government-run-centre-near-dhaka-airport-offers-cheap-stays-expats-1630166</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/government-run-centre-near-dhaka-airport-offers-cheap-stays-expats-1630166</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:34:52 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/11/pxl_20261208_0642354552.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/11/pxl_20261208_0642354552.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Beyond water sharing: The case for the Ganges' right to flow]]></title>
-            <link>https://www.tbsnews.net/features/panorama/beyond-water-sharing-case-ganges-right-flow-1630396</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/beyond-water-sharing-case-ganges-right-flow-1630396</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:34:52 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/india_ganges_sewage.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/india_ganges_sewage.jpg"/>
         </item>
     </channel>
 </rss>
