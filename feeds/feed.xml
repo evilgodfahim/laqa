@@ -4,10 +4,32 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 02:06:02 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 10:02:49 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 02:06:02 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 10:02:49 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Trade organisation rule 2026 is very stringent]]></title>
+            <description><![CDATA[Trade bodies such as the Federation of Chambers of Commerce & Industries, Chambers and associations are regulated under the Trade Organisations Act, 2022 and the Trade Organisations Rules, 2026 – issued by...]]></description>
+            <link>https://tob.news/trade-organisation-rule-2026-is-very-stringent/</link>
+            <guid isPermaLink="true">https://tob.news/trade-organisation-rule-2026-is-very-stringent/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[M S Siddiqui]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 09:58:43 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/11/Foreign-Currency-900x506.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/Foreign-Currency-900x506.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Begum Khaleda Zia’s liberal position and the progress of Bangladesh]]></title>
+            <description><![CDATA[Begum Khaleda Zia established her political career while fighting against the dictatorial rule of H.M. Ershad....]]></description>
+            <link>https://tob.news/begum-khaleda-zias-liberal-position-and-the-progress-of-bangladesh/</link>
+            <guid isPermaLink="true">https://tob.news/begum-khaleda-zias-liberal-position-and-the-progress-of-bangladesh/</guid>
+            <category><![CDATA[Opinion]]></category>
+            <dc:creator><![CDATA[Mohammad Faisal Akber]]></dc:creator>
+            <pubDate>Thu, 31 Dec 2026 09:58:43 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/12/Khaleda-Zia-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/Khaleda-Zia-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[A perfect CGPA, two prestigious scholarships and a journey of perseverance]]></title>
             <link>https://www.tbsnews.net/features/pursuit/perfect-cgpa-two-prestigious-scholarships-and-journey-perseverance-1647641</link>
@@ -4439,24 +4461,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Fri, 11 Dec 2026 21:34:52 GMT</pubDate>
             <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/india_ganges_sewage.jpg" medium="image"/>
             <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/india_ganges_sewage.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Four days to freedom: The battle for Dhaka begins]]></title>
-            <link>https://www.tbsnews.net/features/panorama/four-days-freedom-battle-dhaka-begins-1630401</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/four-days-freedom-battle-dhaka-begins-1630401</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:34:52 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/liberation_.png" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/12/liberation_.png"/>
-        </item>
-        <item>
-            <title><![CDATA[5 days to freedom: New Bangladesh government steps onto free soil]]></title>
-            <link>https://www.tbsnews.net/features/panorama/5-days-freedom-new-bangladesh-government-steps-free-soil-1630176</link>
-            <guid isPermaLink="true">https://www.tbsnews.net/features/panorama/5-days-freedom-new-bangladesh-government-steps-free-soil-1630176</guid>
-            <category><![CDATA[Panorama]]></category>
-            <pubDate>Fri, 11 Dec 2026 21:34:52 GMT</pubDate>
-            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/11/image-117726-1702267249.jpg" medium="image"/>
-            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2026/12/11/image-117726-1702267249.jpg"/>
         </item>
     </channel>
 </rss>
