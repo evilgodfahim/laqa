@@ -4,10 +4,21 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 23:01:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 03:37:46 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 23:01:53 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 03:37:46 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[US midterms and bankruptcy of Bangladesh’s political leadership]]></title>
+            <description><![CDATA[The recent electoral experience in the United States reminds us once again that, however powerful the...]]></description>
+            <link>https://tob.news/us-midterms-and-bankruptcy-of-bangladeshs-political-leadership/</link>
+            <guid isPermaLink="true">https://tob.news/us-midterms-and-bankruptcy-of-bangladeshs-political-leadership/</guid>
+            <category><![CDATA[Analysis]]></category>
+            <dc:creator><![CDATA[Dr Khalilur Rahman]]></dc:creator>
+            <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/11/US-Midterms-1-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/US-Midterms-1-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Khaleda Zia: A reformist prime minister who laid the foundations of Bangladesh’s modern economy]]></title>
             <description><![CDATA[From opening up trade and finance to expanding private-sector participation and investing in girls' education, Khaleda Zia's governments introduced policy changes that helped reshape...]]></description>
@@ -4439,16 +4450,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Sun, 13 Dec 2026 03:34:55 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1797100565_3.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1797100565_3.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Body Shaming Undermines the Dignity and Status of Working Women]]></title>
-            <description><![CDATA[Rebecca Nahar]]></description>
-            <link>https://dailyasianage.com/news/361141/body-shaming-undermines-the-dignity-and-status-of-working-women</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361141/body-shaming-undermines-the-dignity-and-status-of-working-women</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 03:34:55 GMT</pubDate>
-            <media:content url="https://dailyasianage.com/library/small_1797100509_0.jpg" medium="image"/>
-            <media:thumbnail url="https://dailyasianage.com/library/small_1797100509_0.jpg"/>
         </item>
     </channel>
 </rss>
