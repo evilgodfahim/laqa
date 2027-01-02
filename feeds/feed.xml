@@ -4,10 +4,21 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 01 Jan 2027 19:35:43 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 01:05:40 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 01 Jan 2027 19:35:43 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 01:05:40 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Why Bangladesh needs a pre-immigration verification system?]]></title>
+            <description><![CDATA[On the afternoon of 8 August 2026, a young mediation trainer walked into Hazrat Shahjalal International...]]></description>
+            <link>https://tob.news/why-bangladesh-needs-a-pre-immigration-verification-system/</link>
+            <guid isPermaLink="true">https://tob.news/why-bangladesh-needs-a-pre-immigration-verification-system/</guid>
+            <category><![CDATA[Analysis]]></category>
+            <dc:creator><![CDATA[Zulker Naeen]]></dc:creator>
+            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+            <media:content url="https://tob.news/wp-content/uploads/2026/11/immigration-verification-600x338.jpg" medium="image"/>
+            <media:thumbnail url="https://tob.news/wp-content/uploads/2026/11/immigration-verification-600x338.jpg"/>
+        </item>
         <item>
             <title><![CDATA[What Gulf employers really look for in Bangladeshi skilled workers]]></title>
             <link>https://today.thefinancialexpress.com.bd/views-reviews/what-gulf-employers-really-look-for-in-bangladeshi-skilled-workers-1798814381</link>
@@ -4428,14 +4439,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Sun, 13 Dec 2026 18:40:43 GMT</pubDate>
             <media:content url="https://dailyasianage.com/library/small_1797184619_1.jpg" medium="image"/>
             <media:thumbnail url="https://dailyasianage.com/library/small_1797184619_1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Efficacy of Textbooks  Can't Be Replaced by Virtual Stuff]]></title>
-            <description><![CDATA[As classrooms across Bangladesh embrace smart boards, educational apps, and online video]]></description>
-            <link>https://dailyasianage.com/news/361161/efficacy-of-textbooks--cant-be-replaced-by-virtual-stuff</link>
-            <guid isPermaLink="true">https://dailyasianage.com/news/361161/efficacy-of-textbooks--cant-be-replaced-by-virtual-stuff</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:40:43 GMT</pubDate>
         </item>
     </channel>
 </rss>
