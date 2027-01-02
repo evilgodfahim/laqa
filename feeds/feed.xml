@@ -4,17 +4,35 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 07:38:21 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 15:01:22 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 02 Jan 2027 07:38:21 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 15:01:22 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The untapped power of Bangladesh's rooftops and communities]]></title>
+            <description><![CDATA[It is easier to set out such lofty goals than to achieve them. The true challenge is to turn policy pledges into reality through investment, institutional co-ordination and public participation]]></description>
+            <link>https://www.tbsnews.net/thoughts/untapped-power-bangladeshs-rooftops-and-communities-1649586</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/untapped-power-bangladeshs-rooftops-and-communities-1649586</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Sat, 02 Jan 2027 14:57:46 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2027/01/02/kdbrpdwtajnfth4rt5fqty4o4u_1.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2027/01/02/kdbrpdwtajnfth4rt5fqty4o4u_1.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The unexplored economic opportunities in Bangladesh's Jackfruit]]></title>
+            <link>https://www.tbsnews.net/thoughts/unexplored-economic-opportunities-bangladeshs-jackfruit-1649581</link>
+            <guid isPermaLink="true">https://www.tbsnews.net/thoughts/unexplored-economic-opportunities-bangladeshs-jackfruit-1649581</guid>
+            <category><![CDATA[Thoughts]]></category>
+            <pubDate>Sat, 02 Jan 2027 14:57:46 GMT</pubDate>
+            <media:content url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2027/01/02/jackfruit.jpg" medium="image"/>
+            <media:thumbnail url="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2027/01/02/jackfruit.jpg"/>
+        </item>
         <item>
             <title><![CDATA[The power of now: We are so busy living tomorrow that we forget today]]></title>
             <description><![CDATA[For nearly three decades, whenever I have walked into a classroom to meet a new group of students, I have begun not with management theories, business models or academic expectations, but with...]]></description>
             <link>https://tob.news/the-power-of-now-we-are-so-busy-living-tomorrow-that-we-forget-today/</link>
             <guid isPermaLink="true">https://tob.news/the-power-of-now-we-are-so-busy-living-tomorrow-that-we-forget-today/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Dr Palto Datta]]></dc:creator>
             <pubDate>Sat, 02 Jan 2027 07:34:23 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2027/01/living-in-present-900x506.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2027/01/living-in-present-900x506.png"/>
@@ -25,7 +43,6 @@
             <link>https://tob.news/bangladeshs-purchase-of-chinese-fighter-jets-is-a-peace-investment/</link>
             <guid isPermaLink="true">https://tob.news/bangladeshs-purchase-of-chinese-fighter-jets-is-a-peace-investment/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Xia Wenxin]]></dc:creator>
             <pubDate>Sat, 02 Jan 2027 07:34:23 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2026/12/J-10CE-Fighter-600x338.jpg" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2026/12/J-10CE-Fighter-600x338.jpg"/>
@@ -36,7 +53,6 @@
             <link>https://tob.news/dont-copy-others-but-be-inspired-by-them/</link>
             <guid isPermaLink="true">https://tob.news/dont-copy-others-but-be-inspired-by-them/</guid>
             <category><![CDATA[Opinion]]></category>
-            <dc:creator><![CDATA[Navid Alam]]></dc:creator>
             <pubDate>Sat, 02 Jan 2027 07:34:23 GMT</pubDate>
             <media:content url="https://tob.news/wp-content/uploads/2027/01/personal-success-600x338.png" medium="image"/>
             <media:thumbnail url="https://tob.news/wp-content/uploads/2027/01/personal-success-600x338.png"/>
@@ -4433,21 +4449,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <description><![CDATA[It is extremely frustrating that the 30-year term of the Ganges Water Sharing Treaty ended on December 12 without a renewal. Dhaka has written to Delhi several times asking for formal negotiations, only to be met with silence. The only response it received at the eleventh hour contained nothing substantive....]]></description>
             <link>https://today.thefinancialexpress.com.bd/editorial/let-ganga-flow-naturally-1797177546</link>
             <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/let-ganga-flow-naturally-1797177546</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:40:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Getting MNCs into the capital market]]></title>
-            <link>https://today.thefinancialexpress.com.bd/editorial/getting-mncs-into-the-capital-market-1797177580</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/getting-mncs-into-the-capital-market-1797177580</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:40:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fresh boost for family planning programme]]></title>
-            <description><![CDATA[Bangladesh's family planning programme has been one of its success stories. The country's socio-economic progress would not be possible without containment of the burgeoning population. Funds from donors and implementation of well-formulated strategies at the grass-roots level were responsible for the success. Population growth dipped from 3.0 per cent in...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/fresh-boost-for-family-planning-programme-1797177611</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/fresh-boost-for-family-planning-programme-1797177611</guid>
             <category><![CDATA[Editorial]]></category>
             <pubDate>Sun, 13 Dec 2026 18:40:32 GMT</pubDate>
         </item>
