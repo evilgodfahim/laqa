@@ -4,10 +4,58 @@
         <description><![CDATA[Opinion and features from Times of Bangladesh and The Business Standard]]></description>
         <link>https://tob.news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 15:01:22 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 19:55:44 GMT</lastBuildDate>
         <atom:link href="https://tob.news/category/opinion/" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 02 Jan 2027 15:01:22 GMT</pubDate>
+        <pubDate>Sat, 02 Jan 2027 19:55:44 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[The inevitable end of Padma Bank]]></title>
+            <description><![CDATA[Bangladesh Bank has at last done what it should have done years ago by deciding to liquidate Padma Bank, the first commercial bank in the country to meet this end. Such a step is fully justified when about 91 per cent of its total loan have turned bad and depositors...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/the-inevitable-end-of-padma-bank-1798898326</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/the-inevitable-end-of-padma-bank-1798898326</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 02 Jan 2027 19:53:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dynamics of private credit growth]]></title>
+            <description><![CDATA[Over the last couple of months, moderate growth of private credit has raised concerns about a slowdown in investment and economic activity in the country. Private credit growth is considered a key proxy indicator for gauging the dynamism of investment, trade, and commerce in a private-sector-led economy. Data on the...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/dynamics-of-private-credit-growth-1798898398</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/dynamics-of-private-credit-growth-1798898398</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 02 Jan 2027 19:53:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ensuring fairness in public recruitment]]></title>
+            <description><![CDATA[Unlike the recruitment tests conducted by different government bodies, which have often been marred by question paper leaks, favouritism and bribery, the Bangladesh Civil Service (BCS) examination has, by and large, been fair. The three-stage recruitment process conducted by the Bangladesh Public Service Commission (BPSC) is known for its stringent...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/ensuring-fairness-in-public-recruitment-1798898429</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/ensuring-fairness-in-public-recruitment-1798898429</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 02 Jan 2027 19:53:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Secure digital banking, don't shut it down]]></title>
+            <description><![CDATA[Recent disruptions have exposed a gap between Bangladesh's ability to expand digital banking and its capacity to sustain it under threat. Amid warnings of AI-assisted cyberattacks and reports of unauthorised fund transfers, more than two dozen commercial banks and major mobile financial service providers reportedly suspended or restricted parts of...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/secure-digital-banking-dont-shut-it-down-1798898453</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/secure-digital-banking-dont-shut-it-down-1798898453</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 02 Jan 2027 19:53:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Fireworks and noise]]></title>
+            <description><![CDATA[Fireworks can provide spectacular displays, but their impact goes far beyond the visual spectacle. In Bangladesh, fireworks and excessive noise have become major concerns for public health, the environment and citywide safety.Air and noise pollution in Dhaka increased by 36 per cent and 102 per cent, respectively, in the hour...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/editorial/fireworks-and-noise-1798898481</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/fireworks-and-noise-1798898481</guid>
+            <category><![CDATA[Editorial]]></category>
+            <pubDate>Sat, 02 Jan 2027 19:53:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[US aggression against Cuba]]></title>
+            <description><![CDATA[A year that began with the invasion of Venezuela and the abduction of its president ends with another act of aggression against the people of Cuba. Between Venezuela and Cuba came the war on Iran, launched with Israel in February. There has been no full-scale US ground invasion of Cuba...]]></description>
+            <link>https://today.thefinancialexpress.com.bd/views-opinion/us-aggression-against-cuba-1798898539</link>
+            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-opinion/us-aggression-against-cuba-1798898539</guid>
+            <category><![CDATA[Views & Opinion]]></category>
+            <pubDate>Sat, 02 Jan 2027 19:53:28 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[The untapped power of Bangladesh's rooftops and communities]]></title>
             <description><![CDATA[It is easier to set out such lofty goals than to achieve them. The true challenge is to turn policy pledges into reality through investment, institutional co-ordination and public participation]]></description>
@@ -4396,61 +4444,6 @@ The root cause is simple: merchant payments have been made free for users while 
             <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
             <media:content url="https://outspoken.newagebd.com/files/img/202612/aef47520d9bc5043c1a232870a638dca_medium.jpg" medium="image"/>
             <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/aef47520d9bc5043c1a232870a638dca_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[‘Singularity’ and humanity]]></title>
-            <description><![CDATA[OpenAI chief executive officer Sam Altman in a podcast maintained that technological ‘singularity’ — a hypothetical point of time in the curve in human civilisation when super-intelligence, primarily driven by artificial intelligence reaches the level of human intelligence and going beyond, recursively improving itself becomes so rapidly transformative that human civilisation is irreversibly changed — is very close. Beyond this point...]]></description>
-            <link>https://www.newagebd.net/post/opinion/326642/singularity-and-humanity</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326642/singularity-and-humanity</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/0f817ca9e945aad8e3967a36bb6dbb67_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/0f817ca9e945aad8e3967a36bb6dbb67_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Constitutional amendment is reform: Asaduzzaman]]></title>
-            <link>https://www.newagebd.net/post/opinion/326643/constitutional-amendment-is-reform-asaduzzaman</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/opinion/326643/constitutional-amendment-is-reform-asaduzzaman</guid>
-            <category><![CDATA[Opinion]]></category>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/4675bb97335c4525d7dd246d8463e0c4_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/4675bb97335c4525d7dd246d8463e0c4_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ganges treaty failure risks bilateral tension]]></title>
-            <description><![CDATA[THE Ganges Water-Sharing Treaty, which Dhaka and New Delhi signed in 1996, expired on December 12, without any formal negotiations on its renewal or the signing of a new treaty. The proposition risks stoking tension and anti-India sentiment as well as having a potentially adverse impact on agriculture and ecology in downstream Bangladesh. The non-treaty period is likely to deprive Bangladesh of its right to its share of the...]]></description>
-            <link>https://www.newagebd.net/post/editorial/326644/ganges-treaty-failure-risks-bilateral-tension</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/326644/ganges-treaty-failure-risks-bilateral-tension</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/294372aedb3c8592b9984d16e8316f67_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/294372aedb3c8592b9984d16e8316f67_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Air pollution requires action, not promises]]></title>
-            <description><![CDATA[DHAKA has for long grappled with severe air pollution, yet the situation continues to deteriorate despite repeated assurances from the authorities of measures to improve air quality. The city on December 11 topped the global ranking of the most polluted cities, recording an Air Quality Index score of 386, a level classified as hazardous and posing serious public health risks. On November 17, Dhaka topped the global ranking with similar...]]></description>
-            <link>https://www.newagebd.net/post/editorial/326645/air-pollution-requires-action-not-promises</link>
-            <guid isPermaLink="true">https://www.newagebd.net/post/editorial/326645/air-pollution-requires-action-not-promises</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-            <media:content url="https://outspoken.newagebd.com/files/img/202612/494c2a68f3a18b0cb6d1cef8f36c965f_medium.jpg" medium="image"/>
-            <media:thumbnail url="https://outspoken.newagebd.com/files/img/202612/494c2a68f3a18b0cb6d1cef8f36c965f_medium.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Is the US a haven for Global South money?]]></title>
-            <description><![CDATA[On December 1 2026, the Financial Action Task Force (FATF) published its evaluation of the United States (US) with a mixed verdict. The system is mature and highly capable; however, longstanding gaps in corporate transparency and in the regulation of non-financial professions expose it to criminal abuse.This supports a familiar...]]></description>
-            <link>https://today.thefinancialexpress.com.bd/views-reviews/is-the-us-a-haven-for-global-south-money-1797177751</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/views-reviews/is-the-us-a-haven-for-global-south-money-1797177751</guid>
-            <category><![CDATA[Views & Reviews]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:40:29 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Let Ganga flow  naturally]]></title>
-            <description><![CDATA[It is extremely frustrating that the 30-year term of the Ganges Water Sharing Treaty ended on December 12 without a renewal. Dhaka has written to Delhi several times asking for formal negotiations, only to be met with silence. The only response it received at the eleventh hour contained nothing substantive....]]></description>
-            <link>https://today.thefinancialexpress.com.bd/editorial/let-ganga-flow-naturally-1797177546</link>
-            <guid isPermaLink="true">https://today.thefinancialexpress.com.bd/editorial/let-ganga-flow-naturally-1797177546</guid>
-            <category><![CDATA[Editorial]]></category>
-            <pubDate>Sun, 13 Dec 2026 18:40:32 GMT</pubDate>
         </item>
     </channel>
 </rss>
